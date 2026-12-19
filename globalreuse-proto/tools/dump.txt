@@ -1,0 +1,390 @@
+ul.twostep-nav__desktop-links > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Vendors
+ul.twostep-nav__desktop-links > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Buyers
+ul.twostep-nav__desktop-links > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Partnerships
+ul.twostep-nav__desktop-links > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Company
+ul.twostep-nav__desktop-buttons > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Contact
+ul.twostep-nav__desktop-buttons > li.twostep-nav__desktop-li > a.twostep-nav__desktop-link  ::  Buy Inventory
+li.twostep-nav__li > a.twostep-nav__link > span.twostep-nav__link-span  ::  Vendors
+li.twostep-nav__li > a.twostep-nav__link > span.twostep-nav__link-span  ::  Buyers
+li.twostep-nav__li > a.twostep-nav__link > span.twostep-nav__link-span  ::  Partnerships
+li.twostep-nav__li > a.twostep-nav__link > span.twostep-nav__link-span  ::  Company
+ul.twostep-nav__buttons-list > li.twostep-nav__buttons-li > a.twostep-nav__nav-button  ::  Contact
+ul.twostep-nav__buttons-list > li.twostep-nav__buttons-li > a.twostep-nav__nav-button  ::  Buy Inventory
+div.hero-split__text > div.hero-split__text-inner > h2.hero-split__title  ::  Vendors
+div.hero-split__text > div.hero-split__categories > span.scramble-hover-label  ::  Recovery
+div.hero-split__text > div.hero-split__categories > span.scramble-hover-label  ::  Reverse Logistics
+div.hero-split__text > div.hero-split__text-inner > h2.hero-split__title  ::  Buyers
+div.hero-split__text > div.hero-split__categories > span.scramble-hover-label  ::  Home Improvement
+div.hero-split__text > div.hero-split__categories > span.scramble-hover-label  ::  Appliances
+div.text-section__content > div.sanity-blocks > div.rotating-line  ::  We partner with
+span > span.rotating-text__inner > span.rotating-text__word  ::  global brands
+span > span.rotating-text__inner > span.rotating-text__measure  ::  global brands
+div.text-section__content > div.sanity-blocks > div.rotating-line  ::  to take control
+div.text-section__content > div.sanity-blocks > div.rotating-line  ::  of reverse logistics and turn it into a
+div.text-section__content > div.sanity-blocks > div.rotating-line  ::  competitive advantage.
+div.keyframe-slider__title-text-container > span.animated-scramble-label > span  ::  Outcome / Value
+div.text-spacer > div.keyframe-slider__title-text-container > h2.keyframe-slider__title-text  ::  We convert obsolete, damaged, and returned inventory back into working capital, delivering
+div.keyframe-slider__indices > p.keyframe-slider__index-item > span.keyframe-slider__index-num  ::  01
+div.keyframe-slider__indices > p.keyframe-slider__index-item > span.keyframe-slider__index-num  ::  02
+div.keyframe-slider__indices > p.keyframe-slider__index-item > span.keyframe-slider__index-num  ::  03
+div.mini-video-dock__meta > span.animated-scramble-label > span  ::  How it works
+li.keyframe-slider__accordion-item > button.keyframe-slider__accordion-trigger > span.keyframe-slider__accordion-label  ::  Intake / Control
+div.keyframe-slider__accordion-mask > div.keyframe-slider__accordion-inner > p.keyframe-slider__accordion-content  ::  We take control of excess and returned inventory at source, bringing structure, speed, and
+li.keyframe-slider__accordion-item > button.keyframe-slider__accordion-trigger > span.keyframe-slider__accordion-label  ::  Process / Movement
+div.keyframe-slider__accordion-mask > div.keyframe-slider__accordion-inner > p.keyframe-slider__accordion-content  ::  Inventory is assessed, graded, and routed through an integrated network, ensuring products
+li.keyframe-slider__accordion-item > button.keyframe-slider__accordion-trigger > span.keyframe-slider__accordion-label  ::  Outcome / Value
+div.keyframe-slider__accordion-mask > div.keyframe-slider__accordion-inner > p.keyframe-slider__accordion-content  ::  We convert obsolete, damaged, and returned inventory back into working capital, delivering
+li.tabs-section__info-item > button.tabs-section__trigger > span.tabs-section__item-label  ::  Reverse Logistics
+div.tabs-section__content > div.sanity-blocks > p.sanity-block  ::  Registix manages the movement of returned and excess inventory from distribution centers i
+li.tabs-section__info-item > button.tabs-section__trigger > span.tabs-section__item-label  ::  Recovery
+div.tabs-section__content > div.sanity-blocks > p.sanity-block  ::  Inventory is assessed and positioned through structured resale channels to maximize return
+li.tabs-section__info-item > button.tabs-section__trigger > span.tabs-section__item-label  ::  Direct Returns
+div.tabs-section__content > div.sanity-blocks > p.sanity-block  ::  Returned products are handled at the source, allowing for faster intake, grading, and redi
+div.logo-marquee-section__title > span.animated-scramble-label > span  ::  Leading brands recovering with Registix
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  “Across 13 store conversions, Registix
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  coordinated the removal, warehousing, and
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  resale of competitive inventory — allowing a
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  clean transition to Husqvarna product
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  without a day of operational disruption. A
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  critical enabler of this win and a benchmark
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  for future dealer conversions.”
+div > div.text-line-mask > div.text-line  ::  Husqvarna Global Corporation
+div > div.text-line-mask > div.text-line  ::  OPE Manufacturer
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  “We look for partners who challenge the
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  status quo, drive results, and bring
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  innovation to our reverse supply chain.
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  Registix delivers, time and time again.”
+div > div.text-line-mask > div.text-line  ::  Senior Manager - Returns
+div > div.text-line-mask > div.text-line  ::  Fortune 100 Retail Partner
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  “Registix has been a monumental partner in
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  driving results for our reverse logistics
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  efforts across Major Appliances and other
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  core categories. Speed, execution, and
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  recovery aren't just catch phrases, it's what
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  they bring to the table every day.”
+div > div.text-line-mask > div.text-line  ::  Reverse Logistics Manager
+div > div.text-line-mask > div.text-line  ::  Fortune 500 Retail Partner
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  “Throughout our partnership, Registix has
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  consistently demonstrated outstanding
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  support and a commitment to collaboration
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  that truly sets them apart. Their dedication to
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  our success has been evident since day one,
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  and their expertise and responsiveness
+h3.testimonial-lines__h > div.text-line-mask > div.text-line  ::  played a pivotal role in delivering results.”
+div > div.text-line-mask > div.text-line  ::  Joseph Carper, Director of Sales
+div > div.text-line-mask > div.text-line  ::  Husqvarna Group
+div.product-categories__tabs-col > h3.animated-scramble-label > span  ::  Core categories we move
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Major Appliances
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Large household appliances including salvage, customer returns, scratch and dent, or new i
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Hardware & Tools
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Professional and consumer-grade power tools and equipment, including individual units and 
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Outdoor Power Equipment
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Outdoor power equipment from leading brands, palletized and ready for resale or refurbishm
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  General Merchandise
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Mixed loads combining multiple product categories, providing a broad range of inventory su
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Small Appliances
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Palletized small appliances across kitchen and home categories in varying conditions.
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Outdoor Seasonal
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Seasonal outdoor products designed for patio, garden, and exterior use, typically sold in 
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Furniture
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Furniture inventory across home, office, and outdoor categories, including customer return
+nav.product-categories__tabs > div.product-categories__accordion-item > button.product-categories__tab  ::  Heavy Equipment
+div.product-categories__accordion-mask > div.product-categories__accordion-panel-inner > p.product-categories__accordion-text  ::  Large, durable equipment requiring specialist handling and transport, suited for resale, r
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Refrigerators
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Washing machines
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Dryers
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Dishwashers
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Ovens, Ranges, Cooktops
+div.product-categories__video-area > ul.product-categories__video-list-overlay > li.product-categories__video-list-item  ::  Freezers
+p.stories-section__title > span.animated-scramble-label > span  ::  Moving the Industry Forward
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Great partnerships extend beyond the green.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  View on LinkedIn
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  When our partners rise to the occasion, we rise with 'em.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Discover on LinkedIn
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Official Partner of the Carolina Panthers & Charlotte FC.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read more
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Tepper Sports & Entertainment and Registix team up to unveil the Registix Reserve at Bank 
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the article
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  When our partners rise to the occasion, we rise with 'em.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Discover More
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Panthers × Registix Golf Classic
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the recap
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Registix Reserve unveiled at Bank of America Stadium
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the Panthers announcement
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Registix accelerates into NASCAR with JR Motorsports
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the announcement
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Great partnerships extend beyond the green.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  View on LinkedIn
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  When our partners rise to the occasion, we rise with 'em.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Discover on LinkedIn
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Official Partner of the Carolina Panthers & Charlotte FC.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read more
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Tepper Sports & Entertainment and Registix team up to unveil the Registix Reserve at Bank 
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the article
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  When our partners rise to the occasion, we rise with 'em.
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Discover More
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Panthers × Registix Golf Classic
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the recap
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Registix Reserve unveiled at Bank of America Stadium
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the Panthers announcement
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-category  ::  Partnerships
+div.stories-section__media > div.stories-section__news-content > div.stories-section__news-title  ::  Registix accelerates into NASCAR with JR Motorsports
+div.stories-section__news-link-title > a.stories-section__news-link > span  ::  Read the announcement
+div.stories-section__news-link-title > a.stories-section__news-link > span.stories-section__news-link-arrow  ::  ↗
+div.small-stack__intro-left > div.small-stack__intro-left-content > h2.small-stack__title  ::  Partnerships
+div.small-stack__description > div.sanity-blocks > p.sanity-block  ::  Business is a sport. Global brands. NASCAR. The Carolina Panthers. They work with Registix
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  E
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  x
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  p
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  l
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  o
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  r
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  e
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  p
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  a
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  r
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  t
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  n
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  e
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  r
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  s
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  h
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  i
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  p
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  s
+div.flick-group > div.swipe-indicator > span.swipe-indicator__text  ::  ∟ Swipe
+div.stories-stack-mobile__carousel-footer > div.stories-stack-mobile__carousel-title > span.stories-stack-mobile__carousel-title-text  ::  Carolina Panthers
+div.cta-section__subtitle > div.sanity-blocks > p.sanity-block  ::  Let’s move your business forward
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  J
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  o
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  i
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  n
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  t
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  h
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  e
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  n
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  e
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  t
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  w
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  o
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  r
+a.btn-animate-chars > span.btn-animate-chars__text > span  ::  k
+div.footer-menus > div.h6 > div.subdued  ::  ©2026 Registix
+div.footer-menus > div.h6 > div.subdued  ::  The Nation's Largest Liquidator of Home Improvement and Appliances
+div.grid-1 > div.footer-menu-item > h3.footer-menu-title  ::  Find us
+a.footer-menu-content-link > div.sanity-blocks > p.sanity-block  ::  10402 Bailey Rd,
+#501, Cornelius, 
+NC 28031
+div.grid-1 > div.footer-menu-item > h3.footer-menu-title  ::  Connect
+div > div > a.footer-menu-link  ::  Instagram
+div > div > a.footer-menu-link  ::  LinkedIn
+div > div > a.footer-menu-link  ::  Facebook
+div.grid-1 > div.footer-menu-item > h3.footer-menu-title  ::  Let's Work
+div > div > a.footer-menu-link  ::  For Vendors
+div > div > a.footer-menu-link  ::  For Buyers
+div > div > a.footer-menu-link  ::  Partnerships
+div > div > a.footer-menu-link  ::  How it Works
+div > div > a.footer-menu-link  ::  Blueprint
+div.grid-1 > div.footer-menu-item > h3.footer-menu-title  ::  Company
+div > div > a.footer-menu-link  ::  About
+div > div > a.footer-menu-link  ::  Newsroom
+div > div > a.footer-menu-link  ::  Careers
+div > div > a.footer-menu-link  ::  Contact
+MEDIA div.video-preloader__layer-one > div.video-preloader__frame > video.preloader-video :: assets/video/preloader-v8.mp4
+MEDIA a.hero-split__side > div.hero-split__xray > div.hero-split__xray-reveal :: "assets/img/541fc099cb-5504x3072-w2560.jpg"
+MEDIA a.hero-split__side > div.hero-split__xray > div.hero-split__xray-surface :: "assets/img/fc85d54994-5504x3072-w2560.jpg"
+MEDIA a.hero-split__side > div.hero-split__xray > div.hero-split__xray-reveal :: "assets/img/75f29206f2-3200x1799-w2560.jpg"
+MEDIA a.hero-split__side > div.hero-split__xray > div.hero-split__xray-surface :: "assets/img/35f2a30e91-3200x1799-w2560.jpg"
+MEDIA div.keyframe-slider__slider-inner > div.keyframe-slider__video-wrap > video.keyframe-slider__video :: assets/video/model-palette-dark-v1.mp4
+MEDIA div.tabs-section__image-slide > div.tabs-section__image-inner > img.tabs-section__image :: assets/img/6f877e1279-3000x2000.jpg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/dc4052c3fc-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/3f9b3690ac-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1845995fa6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/77a2568386-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/397b9cca48-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/ac7fdc1cc6-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/052cbb0d6a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/79af6a67a3-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/1abe633b86-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/4a501d6081-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/220e6a6d3e-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/f028ddd7fe-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0271c89826-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/779571efa7-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/e47efd5760-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/718d8609fd-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/0f84011d9a-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/55eb29b635-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/8173a76c18-600x400-w700.svg
+MEDIA div.logo-marquee__collection > div.logo-marquee__item > img.logo-marquee__img :: assets/img/fa81845f19-600x400-w700.svg
+MEDIA div.testimonial-lines__item > div.testimonial-lines__large-image > img.testimonial-lines__large-img :: assets/img/5df4232d29-917x780-w2000.jpg
+MEDIA div.testimonial-lines__item > div.testimonial-lines__large-image > img.testimonial-lines__large-img :: assets/img/cd508eb0ee-2000x1118-w2000.jpg
+MEDIA div.testimonial-lines__item > div.testimonial-lines__large-image > img.testimonial-lines__large-img :: assets/img/5c1b4b6e8b-2000x1197-w2000.jpg
+MEDIA div.testimonial-lines__item > div.testimonial-lines__large-image > img.testimonial-lines__large-img :: assets/img/0b67f3bde8-1200x630-w2000.jpg
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-fridge-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-palette-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-strimmers-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-gm-pallet.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-coffee-machine-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-grill-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-couch-v1.mp4
+MEDIA div.product-categories__media-container > div.product-categories__media-slot > video.product-categories__video-player :: assets/video/model-excavator-v1.mp4
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/09debcd137-1450x1915.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/73e8b64e6e-1280x2274.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/39fc559513-1206x1195.jpg
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/dcb4988fd3-1500x1500.jpg
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/d6284cd492-800x990.jpg
+MEDIA div.stories-section__card > div.stories-section__media > video.stories-section__video :: assets/video/04c5b797dcf8.mp4
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/c642299bf3-1280x1919.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/50f534fae5-2560x1440.webp
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/39fc559513-1206x1195.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/73e8b64e6e-1280x2274.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/50f534fae5-2560x1440.webp
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/304ce6de8e-1920x1080.jpg
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/09debcd137-1450x1915.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/73e8b64e6e-1280x2274.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/39fc559513-1206x1195.jpg
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/dcb4988fd3-1500x1500.jpg
+MEDIA div.stories-section__card > div.stories-section__media > img.stories-section__img :: assets/img/d6284cd492-800x990.jpg
+MEDIA div.stories-section__card > div.stories-section__media > video.stories-section__video :: assets/video/04c5b797dcf8.mp4
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/c642299bf3-1280x1919.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/50f534fae5-2560x1440.webp
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/39fc559513-1206x1195.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/73e8b64e6e-1280x2274.jpg
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/50f534fae5-2560x1440.webp
+MEDIA div.stories-section__media > div.stories-section__news-image > img.stories-section__img :: assets/img/304ce6de8e-1920x1080.jpg
+MEDIA div.flick-card > div.flick-card__media > img.cover-image :: assets/img/158e83816c-4908x3292-w1000.jpg
+MEDIA div.flick-card > div.flick-card__media > img.cover-image :: assets/img/1dbe12cd71-2382x1768-w1000.jpg
+MEDIA div.flick-card > div.flick-card__media > img.cover-image :: assets/img/a40b41b9ab-1200x1200-w1000.jpg
+MEDIA div.flick-card > div.flick-card__media > img.cover-image :: assets/img/5d416e134d-2000x1333-w1000.jpg
+MEDIA div.flick-card > div.flick-card__media > img.cover-image :: assets/img/f6ea09695d-3072x4096-w1000.jpg

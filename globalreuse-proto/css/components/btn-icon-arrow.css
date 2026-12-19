@@ -1,0 +1,8 @@
+/* Vue scope data-v-0bc024e4 */
+.btn-icon-arrow[data-v-0bc024e4]{display:inline-flex;flex-shrink:0}
+.btn-icon-arrow[data-v-0bc024e4],.btn-icon-arrow__square[data-v-0bc024e4]{align-items:center;justify-content:center}
+.btn-icon-arrow__square[data-v-0bc024e4]{background-color:var(--red);border-radius:calc(var(--button-border-radius)*.6);display:flex;height:var(--button-arrow-size);position:relative;transition:transform .6s cubic-bezier(.625,.05,0,1);width:var(--button-arrow-size)}
+.btn-icon-arrow__arrow[data-v-0bc024e4]{aspect-ratio:1/1;padding:25%;position:relative;transform:rotate(-45deg)!important}
+.btn-icon-arrow__arrow[data-v-0bc024e4],.btn-icon-arrow__arrow-line[data-v-0bc024e4]:first-child{height:50%;transition:transform .6s cubic-bezier(.625,.05,0,1);width:50%}
+.btn-icon-arrow__arrow-line[data-v-0bc024e4]:first-child{border-right:1px solid var(--white);border-top:1px solid var(--white);left:40%;position:absolute;top:25%;transform:rotate(45deg);transform-origin:center}
+.btn-icon-arrow__arrow-line[data-v-0bc024e4]:last-child{border-top:1px solid var(--white);height:0;left:15%;position:absolute;top:calc(50% - .5px);transform-origin:center;width:80%}

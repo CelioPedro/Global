@@ -1,0 +1,114 @@
+/* Global Reuse prototype: brand overrides + sections that do not exist on the Registix home.
+   Everything here follows the Registix system: --unit-grid spacing, mono uppercase labels (.h6),
+   Fractul headings, thin currentColor lines and one accent colour. */
+
+:root {
+  /* The whole template uses --red as its single accent. Swap it here to try other brand colours:
+     Global Reuse green #1f9d55 · Global Reuse blue #1d4ed8 · their CTA yellow #f5b301 */
+  --red: #1f9d55;
+  --gr-blue: #1d4ed8;
+}
+
+/* ── logo ─────────────────────────────────────────────── */
+.gr-wordmark { display: block; width: 100%; height: auto; color: var(--red); }
+.twostep-nav__logo .logo-svg { width: 170px; }
+.gr-monogram { display: block; color: var(--red); }
+
+.gr-logo {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  font-family: var(--fractul-font); font-weight: 600; color: #fff;
+  font-size: calc((100vw - var(--unit-grid) * 2) / 8.4); line-height: .78; letter-spacing: -.02em;
+  overflow: hidden; padding-top: .08em;
+}
+.gr-logo .logo-letter { display: inline-block; will-change: transform; }
+.gr-logo__gap { width: .25em; }
+
+/* ── stats strip ──────────────────────────────────────── */
+.gr-stats { padding: calc(var(--unit-grid) * .5) 0 calc(var(--unit-grid) * 1.5); }
+.gr-stats__list { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border-color); }
+.gr-stats__item { position: relative; display: flex; flex-direction: column; gap: calc(var(--unit-grid) * .25); padding: calc(var(--unit-grid) * .5) calc(var(--unit-grid) * .4) 0; }
+.gr-stats__item + .gr-stats__item { border-left: 1px solid var(--border-color); }
+.gr-stats__marker { position: absolute; top: -4px; left: -4px; width: 7px; height: 7px; background: var(--red); }
+.gr-stats__num { font-size: calc(var(--unit-grid) * 1.25); line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.gr-stats__label { color: var(--mid-grey); }
+
+/* ── compliance badges inside the logo marquee ────────── */
+.gr-badge { display: block; font-size: clamp(26px, 2.6vw, 44px); font-weight: 600; letter-spacing: -.02em; white-space: nowrap; color: currentColor; opacity: .85; }
+.logo-marquee__item:has(.gr-badge) { display: flex; align-items: center; justify-content: center; }
+
+/* ── FAQ ──────────────────────────────────────────────── */
+.gr-faq { padding: calc(var(--unit-grid) * 2) 0; background: var(--white); }
+.gr-faq__inner { display: grid; grid-template-columns: 9fr 13fr; gap: calc(var(--unit-grid) * 1); }
+.gr-faq__intro { display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--unit-grid) * .35); }
+.gr-faq__title { margin: 0; }
+.gr-faq__lead { color: var(--mid-grey); max-width: 22em; }
+.gr-link { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; font-family: var(--fractul-font); font-size: var(--h5); }
+.gr-faq__list { list-style: none; border-top: 1px solid var(--border-color); }
+.gr-faq__item { border-bottom: 1px solid var(--border-color); }
+.gr-faq__q { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: calc(var(--unit-grid) * .5); text-align: left;
+  background: none; border: 0; color: inherit; cursor: pointer; padding: calc(var(--unit-grid) * .4) 0; font: inherit; font-family: var(--fractul-font); }
+.gr-faq__icon { position: relative; flex: none; width: calc(var(--unit-grid) * .4); aspect-ratio: 1; background: var(--red); transition: transform .3s ease; }
+.gr-faq__icon span { position: absolute; left: 50%; top: 50%; width: 1px; height: 50%; background: #fff; transform: translate(-50%, -50%); transition: transform .3s ease; }
+.gr-faq__icon .is--h { width: 50%; height: 1px; }
+.gr-faq__item[data-open="true"] .gr-faq__icon { transform: rotate(180deg); }
+.gr-faq__item[data-open="true"] .gr-faq__icon span:not(.is--h) { transform: translate(-50%, -50%) rotate(90deg); }
+.gr-faq__a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.65, 0, .35, 1); }
+.gr-faq__a > div { overflow: hidden; }
+.gr-faq__a p { padding: 0 calc(var(--unit-grid) * 1) calc(var(--unit-grid) * .45) 0; opacity: .8; font-size: clamp(16px, 1.1vw, 24px); max-width: 38em; }
+.gr-faq__item[data-open="true"] .gr-faq__a { grid-template-rows: 1fr; }
+
+/* ── evaluation form ──────────────────────────────────── */
+.gr-form { padding: calc(var(--unit-grid) * 2) 0; background: var(--black); color: var(--white); }
+.gr-form__inner { display: grid; grid-template-columns: 11fr 11fr; gap: calc(var(--unit-grid) * 1); align-items: center; }
+.gr-form__intro { display: flex; flex-direction: column; gap: calc(var(--unit-grid) * .45); }
+.gr-form__title { margin: 0; font-size: calc(var(--unit-grid) * 1.35); }
+.gr-form__bullets { list-style: none; display: grid; gap: calc(var(--unit-grid) * .2); font-size: clamp(16px, 1.15vw, 22px); }
+.gr-form__bullets li { display: flex; align-items: center; gap: .75em; }
+.gr-form__tick { width: 8px; height: 8px; background: var(--red); flex: none; }
+.gr-form__panel { position: relative; background: var(--white); color: var(--black); padding: calc(var(--unit-grid) * .6); display: flex; flex-direction: column; gap: calc(var(--unit-grid) * .3); min-height: calc(var(--unit-grid) * 8); }
+.gr-form__head { display: flex; justify-content: space-between; gap: 1em; color: var(--mid-grey); }
+.gr-form__progress { height: 2px; background: var(--border-color); }
+.gr-form__progress span { display: block; height: 100%; width: 50%; background: var(--red); transition: width .5s cubic-bezier(.65, 0, .35, 1); }
+.gr-form__step { border: 0; display: none; flex-direction: column; gap: calc(var(--unit-grid) * .3); }
+.gr-form__step.is--active { display: flex; }
+.gr-form__field { display: flex; flex-direction: column; gap: .5em; }
+.gr-form__field input, .gr-form__field select { font: inherit; font-size: clamp(16px, 1.2vw, 22px); font-family: var(--fractul-font); border: 0; border-bottom: 1px solid var(--border-color); background: transparent; padding: .45em 0; color: inherit; border-radius: 0; outline: none; transition: border-color .3s ease; }
+.gr-form__field input:focus, .gr-form__field select:focus { border-bottom-color: var(--red); }
+.gr-form__field.is--error input, .gr-form__field.is--error select { border-bottom-color: #d33; }
+.gr-form__actions { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+.gr-form__back { background: none; border: 0; cursor: pointer; color: var(--mid-grey); visibility: hidden; }
+.gr-form__panel[data-step-current="2"] .gr-form__back { visibility: visible; }
+.gr-form__submit { background: var(--red); color: #fff; border: 0; cursor: pointer; padding: 1.1em 1.6em; transition: background .3s ease; }
+.gr-form__submit:hover { background: var(--black); }
+.gr-form__safe { color: var(--mid-grey); text-align: center; font-size: 10px; }
+.gr-form__done { display: none; flex-direction: column; gap: .5em; }
+.gr-form__done .h6 { color: var(--red); }
+.gr-form__note { color: var(--mid-grey); font-size: 14px; }
+.gr-form__panel.is--done .gr-form__step, .gr-form__panel.is--done .gr-form__actions, .gr-form__panel.is--done .gr-form__progress { display: none; }
+.gr-form__panel.is--done .gr-form__done { display: flex; }
+
+/* ── floating WhatsApp ────────────────────────────────── */
+.gr-whatsapp { position: fixed; right: 20px; bottom: 20px; z-index: 50; display: flex; align-items: center; gap: .8em;
+  background: var(--black); color: #fff; text-decoration: none; padding: 1em 1.3em; font-size: 11px; transition: background .3s ease; }
+.gr-whatsapp:hover { background: var(--red); }
+.gr-whatsapp__dot { width: 8px; height: 8px; border-radius: 50%; background: #25d366; box-shadow: 0 0 0 0 #25d36680; animation: gr-pulse 2s infinite; }
+@keyframes gr-pulse { 70% { box-shadow: 0 0 0 8px #25d36600; } 100% { box-shadow: 0 0 0 0 #25d36600; } }
+
+/* ── mobile ───────────────────────────────────────────── */
+@media (max-width: 999px) {
+  .gr-stats__list { grid-template-columns: repeat(2, 1fr); }
+  .gr-stats__item:nth-child(3) { border-left: 0; }
+  .gr-stats__item { padding-bottom: calc(var(--unit-grid) * .4); }
+  .gr-faq__inner, .gr-form__inner { grid-template-columns: 1fr; }
+  .gr-logo { font-size: calc((100vw - 30px) / 8.4); }
+}
+
+/* FK Grotesk Mono (trial) has no accented glyphs: use Geist Mono (OFL, already bundled) for Portuguese */
+:root { --mono: "Geist Mono", monospace; }
+.gr-stats { position: relative; z-index: 1; background: var(--white); }
+.logo-marquee:nth-child(2) .gr-badge { color: var(--white); opacity: .7; }
+.footer-logo .logo { width: 100%; }
+.gr-logo { width: 100%; }
+
+/* own category stills (replace the 3D videos) */
+.gr-cat-img{width:78%;height:78%;object-fit:contain;display:block;transform:translate(9%,-7%)}

@@ -1,0 +1,8 @@
+/* Vue scope data-v-e1ca08cd */
+.two-columns[data-v-e1ca08cd]{padding:calc(var(--unit-grid)*1) calc(var(--unit-grid)*2)}
+.two-columns__grid[data-v-e1ca08cd]{align-items:center;display:grid;grid-template-columns:1fr}
+@media(min-width:1000px){.two-columns__grid[data-v-e1ca08cd]{grid-template-columns:1fr 1fr}}
+.two-columns__left[data-v-e1ca08cd]{display:flex;flex-direction:column;gap:calc(var(--unit-grid)*.35);padding:0 calc(var(--unit-grid)*2) 0 calc(var(--unit-grid)*1)}
+.two-columns__right[data-v-e1ca08cd]{padding:calc(var(--unit-grid)*1);position:relative}
+.two-columns__media[data-v-e1ca08cd]{overflow:hidden;position:relative;width:100%}
+.two-columns__image[data-v-e1ca08cd],.two-columns__video[data-v-e1ca08cd]{height:100%;inset:0;-o-object-fit:cover;object-fit:cover;position:absolute;width:100%}

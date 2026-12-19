@@ -1,0 +1,6 @@
+/* Vue scope data-v-5cb1bd03 */
+.matrix-grid[data-v-5cb1bd03]{inset:0;overflow:hidden;pointer-events:none;position:absolute}
+.matrix-grid__content[data-v-5cb1bd03]{position:relative;z-index:1}
+.matrix-grid__containers[data-v-5cb1bd03]{inset:0;position:absolute}
+.matrix-grid__base[data-v-5cb1bd03],.matrix-grid__duplicate[data-v-5cb1bd03]{background-image:radial-gradient(circle,var(--matrix-base) var(--matrix-dot-size),transparent var(--matrix-dot-size));background-position:center 0;background-size:var(--matrix-gap) var(--matrix-gap);inset:0;position:absolute}
+.matrix-grid__duplicate[data-v-5cb1bd03]{--xpercent:50%;--ypercent:50%;background-image:radial-gradient(circle,var(--matrix-spotlight) var(--matrix-dot-size),transparent var(--matrix-dot-size));mask-image:radial-gradient(circle at var(--xpercent) var(--ypercent),#000 var(--matrix-spotlight-inner,15%),transparent var(--matrix-spotlight-outer,25%));-webkit-mask-image:radial-gradient(circle at var(--xpercent) var(--ypercent),#000 var(--matrix-spotlight-inner,15%),transparent var(--matrix-spotlight-outer,25%))}

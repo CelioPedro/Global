@@ -1,0 +1,6 @@
+/* Vue scope data-v-f428450a */
+.link-animate-chars[data-v-f428450a]{color:inherit;cursor:pointer;display:inline;position:relative;text-decoration:underline}
+.link-animate-chars__text[data-v-f428450a]{line-height:1.3;white-space:nowrap}
+.link-animate-chars[data-v-f428450a] [data-link-animate-chars]{display:inline-block;overflow:hidden;position:relative}
+.link-animate-chars[data-v-f428450a] [data-link-animate-chars] span{display:inline-block;position:relative;text-shadow:0 1.3em currentColor;transform:translateY(0) rotate(.001deg);transition:transform .6s cubic-bezier(.625,.05,0,1)}
+.link-animate-chars[data-v-f428450a]:hover [data-link-animate-chars] span{transform:translateY(-1.3em) rotate(.001deg)}

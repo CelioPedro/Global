@@ -1,0 +1,49 @@
+/* Vue scope data-v-2bd4829e */
+.hero-video[data-v-2bd4829e]{align-items:center;display:flex;height:100vh;justify-content:center;overflow:hidden;position:relative;--progress:0}
+.hero-video__inner[data-v-2bd4829e]{height:100%;position:relative;width:100%}
+.hero-video__title[data-v-2bd4829e]{color:var(--white,#fff);display:flex;flex-wrap:wrap;font-size:clamp(1.5rem,3vw,2.5rem);font-weight:600;gap:.25em;justify-content:center;margin:0;position:relative;text-shadow:0 1px 2px rgba(0,0,0,.5);transform:translateY(-15%);z-index:10}
+.hero-video__title-left[data-v-2bd4829e]{transform:translate3d(calc(var(--progress)*(-66vw + 100%) - .5vw),0,0)}
+.hero-video__title-right[data-v-2bd4829e]{transform:translate3d(calc(var(--progress)*(66vw - 100%)),0,0)}
+@media(max-width:768px){.hero-video__title[data-v-2bd4829e]{font-size:9vw}.hero-video__title-left[data-v-2bd4829e]{transform:translate3d(calc(var(--progress)*(-100vw + 100%) - .5vw),0,0)}.hero-video__title-right[data-v-2bd4829e]{transform:translate3d(calc(var(--progress)*(100vw - 100%)),0,0)}}
+.hero-video__media[data-v-2bd4829e]{transform:scale(var(--progress));z-index:-1}
+.hero-video__media[data-v-2bd4829e],.hero-video__media-back[data-v-2bd4829e],.hero-video__media-front[data-v-2bd4829e]{height:100%;left:0;position:absolute;top:0;width:100%}
+.hero-video__media-front[data-v-2bd4829e]{filter:blur(2px)}
+.hero-video__media-back img[data-v-2bd4829e],.hero-video__media-front img[data-v-2bd4829e]{height:100%;-o-object-fit:cover;object-fit:cover;-o-object-position:center;object-position:center;position:absolute;width:100%}
+.hero-video__media-front img[data-v-2bd4829e]{mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 70%);mask-position:50% 50%;-webkit-mask-position:50% 50%;mask-size:cover;-webkit-mask-size:cover}
+.hero-video__media-front.front-1[data-v-2bd4829e]{transform:scale(1)}
+.hero-video__media-front.front-2[data-v-2bd4829e]{transform:scale(.85)}
+.hero-video__media-front.front-3[data-v-2bd4829e]{transform:scale(.6)}
+.hero-video__media-front.front-4[data-v-2bd4829e]{transform:scale(.45)}
+.hero-video__media-front.front-5[data-v-2bd4829e]{transform:scale(.3)}
+.hero-video__media-front.front-6[data-v-2bd4829e]{transform:scale(.15)}
+.hero-video__placeholder[data-v-2bd4829e]{background:linear-gradient(135deg,#1a1a2e,#16213e 50%,#0f3460);inset:0;position:absolute}
+.hero-video__placeholder--small[data-v-2bd4829e]{background:linear-gradient(135deg,#2a2a4a,#1a1a3a);border-radius:4px;height:10vw;min-height:60px;min-width:60px;position:absolute;width:10vw}
+@media(max-width:768px){.hero-video__placeholder--small[data-v-2bd4829e]{height:20vw;width:20vw}}
+.hero-video__images[data-v-2bd4829e]{height:100vh;left:0;perspective:100vh;pointer-events:none;position:absolute;top:0;width:100vw}
+.hero-video__image-slot[data-v-2bd4829e]{aspect-ratio:1;height:auto;overflow:hidden;position:absolute;width:10vw}
+.hero-video__image-slot .hero-video__placeholder--small[data-v-2bd4829e],.hero-video__image-slot img[data-v-2bd4829e]{display:block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}
+@media(max-width:768px){.hero-video__image-slot[data-v-2bd4829e]{width:20vw}}
+.hero-video__image-slot[data-v-2bd4829e]:first-of-type{left:-3vw;top:15vw}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(2){left:20vw;top:5vw}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(3){left:26.5vw;top:8vw}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(4){left:auto;right:18vw;top:18vw}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(5){left:auto;right:10vw;top:5vw}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(6){bottom:5vw;left:10vw;top:auto}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(7){bottom:8vw;left:22.5vw;top:auto}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(8){bottom:3vw;left:45vw;top:auto}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(9){bottom:5vw;left:auto;right:15vw;top:auto}
+.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(10){bottom:9vw;left:auto;right:7vw;top:auto}
+@media(max-width:768px){.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(3){left:30vw;top:30vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(4){right:15vw;top:30vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(5){right:5vw;top:10vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(6){left:5vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(7){bottom:27.5vw;left:10vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(8){bottom:10vw;left:35vw}.hero-video__image-slot[data-v-2bd4829e]:nth-of-type(10){bottom:22vw;right:3vw}}
+.hero-video__video-wrap[data-v-2bd4829e]{align-items:center;display:flex;inset:0;justify-content:center;opacity:0;pointer-events:none;position:absolute;transition:opacity .3s ease;z-index:20}
+.hero-video__video-wrap--visible[data-v-2bd4829e]{opacity:1;pointer-events:auto}
+.hero-video__video-wrap--playing .hero-video__play-btn[data-v-2bd4829e]{display:none}
+.hero-video__video[data-v-2bd4829e]{height:100%;inset:0;-o-object-fit:cover;object-fit:cover;position:absolute;width:100%}
+.hero-video__play-btn[data-v-2bd4829e]{align-items:center;background:#0006;border:3px solid hsla(0,0%,100%,.9);border-radius:50%;color:#fff;cursor:pointer;display:flex;height:80px;justify-content:center;opacity:0;padding:0 0 0 6px;position:relative;transform:scale(.8);transition:opacity .3s ease,transform .3s ease,background .2s ease;width:80px;z-index:2}
+.hero-video__play-btn[data-v-2bd4829e]:hover{background:#0009}
+.hero-video__play-btn--visible[data-v-2bd4829e]{opacity:1;transform:scale(1)}
+.hero-video__play-btn svg[data-v-2bd4829e]{height:32px;width:32px}
+.hero-video__close-btn[data-v-2bd4829e]{align-items:center;background:#00000080;border:none;border-radius:50%;color:#fff;cursor:pointer;display:flex;height:44px;justify-content:center;padding:0;position:absolute;right:20px;top:20px;transition:background .2s ease;width:44px;z-index:3}
+.hero-video__close-btn[data-v-2bd4829e]:hover{background:#000000b3}
+.hero-video__close-btn svg[data-v-2bd4829e]{height:24px;width:24px}
+.hero-video--fallback[data-v-2bd4829e]{min-height:100vh}
+.hero-video--fallback .hero-video__placeholder[data-v-2bd4829e]{inset:0;position:absolute}

@@ -1,0 +1,2469 @@
+{
+ "page": {
+  "_id": "1e0a8e47-b95a-4f5d-ae54-9ea7f286915e",
+  "brands": [
+   {
+    "_id": "e6df2c6d-f7e2-4061-996b-ece6029daff0",
+    "image": {
+     "asset": {
+      "_id": "image-77a2568386b83692e63dc77a515be217244c717c-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/77a2568386b83692e63dc77a515be217244c717c-600x400.svg"
+     }
+    },
+    "name": "Greenworks"
+   },
+   {
+    "_id": "31e87e3f-e26f-4144-8b54-cd25a72b0f8c",
+    "image": {
+     "asset": {
+      "_id": "image-0271c89826313bd4c1a9eebd58c3d4848864f01f-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/0271c89826313bd4c1a9eebd58c3d4848864f01f-600x400.svg"
+     }
+    },
+    "name": "Lowe's"
+   },
+   {
+    "_id": "47dc6d32-6594-4464-9486-e4792bd78b84",
+    "image": {
+     "asset": {
+      "_id": "image-779571efa7213015f0c93e131bd92a4c62fddbc0-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/779571efa7213015f0c93e131bd92a4c62fddbc0-600x400.svg"
+     }
+    },
+    "name": "Senix"
+   },
+   {
+    "_id": "0f4e9779-fd01-4aa8-89dd-b4eaed8a4fee",
+    "image": {
+     "asset": {
+      "_id": "image-f028ddd7fe5ce3197f61e2f882f42498b84af4a9-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/f028ddd7fe5ce3197f61e2f882f42498b84af4a9-600x400.svg"
+     }
+    },
+    "name": "RXO"
+   },
+   {
+    "_id": "c124074c-8dc2-48cc-8a70-952c9ba8570f",
+    "image": {
+     "asset": {
+      "_id": "image-397b9cca48658966fb0d5e3f9b3ab4dede8b6fd6-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/397b9cca48658966fb0d5e3f9b3ab4dede8b6fd6-600x400.svg"
+     }
+    },
+    "name": "The Home Depot"
+   },
+   {
+    "_id": "09e3430f-20e2-493c-978e-a665dbe53ef8",
+    "image": {
+     "asset": {
+      "_id": "image-79af6a67a325426ba681209a76b6c47fa0489cbb-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/79af6a67a325426ba681209a76b6c47fa0489cbb-600x400.svg"
+     }
+    },
+    "name": "Bosch"
+   },
+   {
+    "_id": "7d23d3f5-ff33-4f82-b353-0a00615aee32",
+    "image": {
+     "asset": {
+      "_id": "image-3f9b3690ace8a011c9e1dbc547ac384d30769326-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/3f9b3690ace8a011c9e1dbc547ac384d30769326-600x400.svg"
+     }
+    },
+    "name": "James Martin Vanities"
+   },
+   {
+    "_id": "9f817c6c-e230-4bfa-8ac7-443f38af5bf2",
+    "image": {
+     "asset": {
+      "_id": "image-1abe633b86d3e2baf2a0a6cdddc406a78eeae93f-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/1abe633b86d3e2baf2a0a6cdddc406a78eeae93f-600x400.svg"
+     }
+    },
+    "name": "Ashley"
+   },
+   {
+    "_id": "867a8943-106a-4559-8c2e-570fefc3162b",
+    "image": {
+     "asset": {
+      "_id": "image-dc4052c3fc0a03bd4bbe34a5f2cc019c633f80c1-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/dc4052c3fc0a03bd4bbe34a5f2cc019c633f80c1-600x400.svg"
+     }
+    },
+    "name": "Best Buy"
+   },
+   {
+    "_id": "5b9e92b4-1be0-48f3-ad00-7c7f5e3ce60d",
+    "image": {
+     "asset": {
+      "_id": "image-fa81845f19c5aaf5d09aaf84f17f847d7a784f33-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/fa81845f19c5aaf5d09aaf84f17f847d7a784f33-600x400.svg"
+     }
+    },
+    "name": "Electrolux"
+   },
+   {
+    "_id": "4b73e9ba-68e5-42a7-99b6-a8fa160192b4",
+    "image": {
+     "asset": {
+      "_id": "image-e47efd576093e0d0d366d9bd1286d9769166cebd-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/e47efd576093e0d0d366d9bd1286d9769166cebd-600x400.svg"
+     }
+    },
+    "name": "Mohawk Industries"
+   },
+   {
+    "_id": "dca82c53-0e84-4818-a206-cc1d6361ae7b",
+    "image": {
+     "asset": {
+      "_id": "image-ac7fdc1cc663a8f1cdc5308331cbc39a4cda904e-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/ac7fdc1cc663a8f1cdc5308331cbc39a4cda904e-600x400.svg"
+     }
+    },
+    "name": "Snapper"
+   },
+   {
+    "_id": "c0cb697f-13a2-4007-bfc1-9543a955e792",
+    "image": {
+     "asset": {
+      "_id": "image-0f84011d9a3072575ccf3f69346eb4e0ab4a1a99-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/0f84011d9a3072575ccf3f69346eb4e0ab4a1a99-600x400.svg"
+     }
+    },
+    "name": "Generac"
+   },
+   {
+    "_id": "652870d0-76b8-47e4-ad85-84edf83fed05",
+    "image": {
+     "asset": {
+      "_id": "image-4a501d6081bf93e7d5a2497793d9cbaa184fa13e-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/4a501d6081bf93e7d5a2497793d9cbaa184fa13e-600x400.svg"
+     }
+    },
+    "name": "Toro"
+   },
+   {
+    "_id": "291cbed1-0a66-4f0b-81a6-da14bbbbcc0d",
+    "image": {
+     "asset": {
+      "_id": "image-052cbb0d6ab8f730d614f417e635d4b9beadf71f-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/052cbb0d6ab8f730d614f417e635d4b9beadf71f-600x400.svg"
+     }
+    },
+    "name": "Husqvarna"
+   },
+   {
+    "_id": "06807977-17c8-4226-b6a7-c360d8fc4d1b",
+    "image": {
+     "asset": {
+      "_id": "image-8173a76c18941eaad658762401e14345d94a9495-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/8173a76c18941eaad658762401e14345d94a9495-600x400.svg"
+     }
+    },
+    "name": "Murray"
+   },
+   {
+    "_id": "0adfeb65-1ac7-4ade-a6b7-7e21600fd728",
+    "image": {
+     "asset": {
+      "_id": "image-220e6a6d3ead53a1f227efac924ee2e10bea2c7e-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/220e6a6d3ead53a1f227efac924ee2e10bea2c7e-600x400.svg"
+     }
+    },
+    "name": "Camping World"
+   },
+   {
+    "_id": "a5e99c38-f848-4b94-90b3-5f3fe2bfffdf",
+    "image": {
+     "asset": {
+      "_id": "image-55eb29b6351e437afd1d9d6bcc9d82f0aa63532a-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/55eb29b6351e437afd1d9d6bcc9d82f0aa63532a-600x400.svg"
+     }
+    },
+    "name": "Frigidaire"
+   },
+   {
+    "_id": "4688e351-f143-4285-a0b5-9a4a85e0f553",
+    "image": {
+     "asset": {
+      "_id": "image-718d8609fdc13bcc0be58f4e2d4e0f19c01f42d9-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/718d8609fdc13bcc0be58f4e2d4e0f19c01f42d9-600x400.svg"
+     }
+    },
+    "name": "Cosmos"
+   },
+   {
+    "_id": "41fcedcc-bfa1-407d-b7b9-069ef870d628",
+    "image": {
+     "asset": {
+      "_id": "image-1845995fa6177bae2a1707cc4e3dc340552ad863-600x400-svg",
+      "metadata": {
+       "dimensions": {
+        "height": 400,
+        "width": 600
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/1845995fa6177bae2a1707cc4e3dc340552ad863-600x400.svg"
+     }
+    },
+    "name": "Shaw Floors"
+   }
+  ],
+  "newsArticles": [
+   {
+    "_id": "newsArticle-registix-names-neal-shelton-svp-of-business-development-partnerships",
+    "cardAspectRatio": "tall",
+    "category": {
+     "_id": "newsCategory-news",
+     "slug": "news",
+     "title": "News"
+    },
+    "excerpt": "On July 16, 2026, Registix announced the appointment of Neal Shelton as Senior Vice President of Business Development & Partnerships. Shelton brings more than 30 years of sales and category leadership across the exact verticals Registix serves, including senior commercial roles…",
+    "externalLinkLabel": "Read the AP News announcement →",
+    "externalUrl": "https://apnews.com/press-release/ein-presswire-newsmatics/press-release-93bdf3b4fa592eb33383ff24a584d7aa",
+    "heroImage": {
+     "alt": "Registix names Neal Shelton SVP of Business Development & Partnerships",
+     "asset": {
+      "_id": "image-ebd1677a671a6271864f9a7192d85e7a1ae3f7da-1080x1350-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1350,
+        "width": 1080
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/ebd1677a671a6271864f9a7192d85e7a1ae3f7da-1080x1350.jpg"
+     }
+    },
+    "publishedAt": "2026-07-16T12:00:00.000Z",
+    "slug": "registix-names-neal-shelton-svp-of-business-development-partnerships",
+    "title": "Registix names Neal Shelton SVP of Business Development & Partnerships"
+   },
+   {
+    "_id": "newsArticle-panthers-registix-golf-classic",
+    "cardAspectRatio": "tall",
+    "category": {
+     "_id": "newsCategory-partnerships",
+     "slug": "partnerships",
+     "title": "Partnerships"
+    },
+    "excerpt": "On May 11, 2026, Registix and the Carolina Panthers teamed up for the Registix × Carolina Panthers Golf Classic. Leaders, operators, competitors, and builders from across the network came together to move the game forward. Partnerships that start on the field extend well beyond…",
+    "externalLinkLabel": "Read the recap →",
+    "externalUrl": "https://www.linkedin.com/posts/registix_great-partnerships-start-on-the-banner-but-activity-7459950499153293312-zBjk",
+    "heroImage": {
+     "alt": "Panthers × Registix Golf Classic",
+     "asset": {
+      "_id": "image-73e8b64e6e425085d53a02a6d63bd858090cecec-1280x2274-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 2274,
+        "width": 1280
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/73e8b64e6e425085d53a02a6d63bd858090cecec-1280x2274.jpg"
+     }
+    },
+    "publishedAt": "2026-05-11T12:00:00.000Z",
+    "slug": "panthers-registix-golf-classic",
+    "title": "Panthers × Registix Golf Classic"
+   },
+   {
+    "_id": "newsArticle-registix-reserve-unveiled-at-bank-of-america-stadium",
+    "cardAspectRatio": "tall",
+    "category": {
+     "_id": "newsCategory-partnerships",
+     "slug": "partnerships",
+     "title": "Partnerships"
+    },
+    "excerpt": "On September 10, 2025, Tepper Sports & Entertainment and Registix unveiled the Registix Reserve, a re-imagined premium space within Bank of America Stadium that includes the former Platinum Access entrance near North Gate and The Vault. The Reserve welcomes Carolina Panthers and…",
+    "externalLinkLabel": "Read the Panthers announcement →",
+    "externalUrl": "https://www.panthers.com/news/tepper-sports-entertainment-and-registix-team-up-to-unveil-the-registix-reserve-at-bank-of-america-stadium",
+    "heroImage": {
+     "alt": "Registix Reserve unveiled at Bank of America Stadium",
+     "asset": {
+      "_id": "image-50f534fae53bc97896228ab1f181f380ccb1eccf-2560x1440-webp",
+      "metadata": {
+       "dimensions": {
+        "height": 1440,
+        "width": 2560
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/50f534fae53bc97896228ab1f181f380ccb1eccf-2560x1440.webp"
+     }
+    },
+    "publishedAt": "2025-09-10T12:00:00.000Z",
+    "slug": "registix-reserve-unveiled-at-bank-of-america-stadium",
+    "title": "Registix Reserve unveiled at Bank of America Stadium"
+   },
+   {
+    "_id": "newsArticle-registix-accelerates-into-nascar-with-jr-motorsports",
+    "cardAspectRatio": "tall",
+    "category": {
+     "_id": "newsCategory-partnerships",
+     "slug": "partnerships",
+     "title": "Partnerships"
+    },
+    "excerpt": "On April 16, 2025, Registix announced a multi-year, multi-car sponsorship with JR Motorsports spanning the 2025 and 2026 NASCAR Xfinity Series seasons. Registix serves as primary sponsor across five races per season and as full-year associate on Connor Zilisch's No. 88 Chevrolet…",
+    "externalLinkLabel": "Read the announcement →",
+    "externalUrl": "https://www.jrmracing.com/2025/04/16/registix-jr-motorsports-join-forces-in-multi-year-agreement/",
+    "heroImage": {
+     "alt": "Registix accelerates into NASCAR with JR Motorsports",
+     "asset": {
+      "_id": "image-304ce6de8e8121d9f475355be07add5aaa62bc00-1920x1080-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1080,
+        "width": 1920
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/304ce6de8e8121d9f475355be07add5aaa62bc00-1920x1080.jpg"
+     }
+    },
+    "publishedAt": "2025-04-16T12:00:00.000Z",
+    "slug": "registix-accelerates-into-nascar-with-jr-motorsports",
+    "title": "Registix accelerates into NASCAR with JR Motorsports"
+   },
+   {
+    "_id": "newsArticle-registix-expands-with-110-000-sq-ft-cornelius-facility",
+    "cardAspectRatio": "tall",
+    "category": {
+     "_id": "newsCategory-news",
+     "slug": "news",
+     "title": "News"
+    },
+    "excerpt": "On March 21, 2025, Registix leased a 110,250 sq ft warehouse at 10847 Bailey Road in Cornelius. Developed by Crow Holdings at Bailey Commerce Center, the facility consolidates buyer-facing distribution and marks a major expansion of Registix reverse logistics operations in North…",
+    "externalLinkLabel": "Read the Charlotte Business Journal coverage →",
+    "externalUrl": "https://www.bizjournals.com/charlotte/news/2025/03/21/registix-logistics-crow-holdings-cornelius-lease.html",
+    "heroImage": {
+     "alt": "Registix expands with 110,000+ sq ft Cornelius facility",
+     "asset": {
+      "_id": "image-6f877e1279dd6996811653f4a4bd3defd4c9d4aa-3000x2000-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 2000,
+        "width": 3000
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/6f877e1279dd6996811653f4a4bd3defd4c9d4aa-3000x2000.jpg"
+     }
+    },
+    "publishedAt": "2025-03-21T12:00:00.000Z",
+    "slug": "registix-expands-with-110-000-sq-ft-cornelius-facility",
+    "title": "Registix expands with 110,000+ sq ft Cornelius facility"
+   }
+  ],
+  "sections": [
+   {
+    "_id": "35bb068c-a4a1-472d-9f0b-6e1e84fb0ebb",
+    "_type": "pageSection",
+    "heroLeft": {
+     "backgroundColor": "black",
+     "backgroundImage": {
+      "asset": {
+       "_id": "image-fc85d54994d73199fccc0963ddbd695b3b3cb254-5504x3072-jpg",
+       "metadata": {
+        "dimensions": {
+         "height": 3072,
+         "width": 5504
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/fc85d54994d73199fccc0963ddbd695b3b3cb254-5504x3072.jpg"
+      }
+     },
+     "backgroundImagePosition": "left center",
+     "backgroundImageSize": "140",
+     "backgroundImageXray": {
+      "asset": {
+       "_id": "image-541fc099cbba432cfbcf51a679a857bf67e98c85-5504x3072-jpg",
+       "metadata": {
+        "dimensions": {
+         "height": 3072,
+         "width": 5504
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/541fc099cbba432cfbcf51a679a857bf67e98c85-5504x3072.jpg"
+      }
+     },
+     "backgroundMediaType": "xray",
+     "buttonDisplay": "click_anywhere",
+     "buttonLink": {
+      "slug": {
+       "_type": "slug",
+       "current": "vendors"
+      }
+     },
+     "buttonText": "For Vendors",
+     "categories": [
+      "Recovery",
+      "Reverse Logistics"
+     ],
+     "subtitle": "Reverse logistics and recovery specialists",
+     "textColor": "white",
+     "title": "Vendors"
+    },
+    "heroRight": {
+     "backgroundColor": "lightGrey",
+     "backgroundImage": {
+      "asset": {
+       "_id": "image-35f2a30e91aafcc22b3e57ac70ffcee4d2e60a4d-3200x1799-jpg",
+       "metadata": {
+        "dimensions": {
+         "height": 1799,
+         "width": 3200
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/35f2a30e91aafcc22b3e57ac70ffcee4d2e60a4d-3200x1799.jpg"
+      }
+     },
+     "backgroundImagePosition": "left center",
+     "backgroundImagePositionMobile": "left center",
+     "backgroundImageSize": "140",
+     "backgroundImageSizeMobile": "160",
+     "backgroundImageXray": {
+      "asset": {
+       "_id": "image-75f29206f2d9e41cef71d5a7d49942eddf2f87b1-3200x1799-jpg",
+       "metadata": {
+        "dimensions": {
+         "height": 1799,
+         "width": 3200
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/75f29206f2d9e41cef71d5a7d49942eddf2f87b1-3200x1799.jpg"
+      }
+     },
+     "backgroundMediaType": "xray",
+     "backgroundMediaVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/registix-buyers-banner.mp4",
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": true,
+     "buttonLink": {
+      "slug": {
+       "_type": "slug",
+       "current": "buyers"
+      }
+     },
+     "buttonText": "For Buyers",
+     "categories": [
+      "Home Improvement",
+      "Appliances"
+     ],
+     "subtitle": "Leaders in home improvement and appliances",
+     "title": "Buyers"
+    },
+    "heroSplitBgImageOverlay": false,
+    "heroSplitContentFadeOnScroll": true,
+    "heroSplitEnableSideWidthHover": true,
+    "heroSplitLayout": "split",
+    "heroSplitShowTitle": true,
+    "heroSplitTextColor": "black",
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "sectionType": "heroSplit",
+    "smallStackLinkType": "page",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesStackIntroLinkType": "page",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Split Screen"
+   },
+   {
+    "_id": "3dfc7346-7073-479a-9a95-cc744f40630b",
+    "_type": "pageSection",
+    "cardsBackgroundColor": "dark-grey",
+    "cardsTextColor": "white",
+    "ctaButtonIcon": false,
+    "heroLeft": {
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroRight": {
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroSplitContentFadeOnScroll": false,
+    "heroSplitLayout": "split",
+    "heroSplitShowTitle": false,
+    "heroTextAlignment": "centered",
+    "heroToParallaxTextAlignment": "bottom",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "horizontalDragGalleryAutoScroll": true,
+    "horizontalDragGalleryBevelSize": 0.08,
+    "horizontalDragGalleryDragEffect": "scatter",
+    "infoBlocksBevelBottomRight": false,
+    "infoBlocksBorderBottom": false,
+    "logoGridDark": false,
+    "logoGridExtraPadding": false,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "newsRemoveBottomPadding": false,
+    "newsShowTitle": true,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "productCategoriesButtonIcon": false,
+    "productCategoriesDisableScrollInteraction": false,
+    "sectionType": "text",
+    "showreelHeroShowLogo": false,
+    "smallStackLinkType": "page",
+    "spiralGalleryDark": false,
+    "spiralGalleryIntroAnimation": "none",
+    "spiralGalleryShowTextBefore": false,
+    "storiesAutoScroll": true,
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesRemoveBottomPadding": false,
+    "storiesShowSubtitle": true,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "tabsDark": false,
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textContent": [
+     {
+      "_type": "block",
+      "children": [
+       {
+        "_type": "span",
+        "text": "We partner with [retailers, OEMs, global brands] to take control of reverse logistics and turn it into a competitive advantage."
+       }
+      ],
+      "style": "normal"
+     }
+    ],
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Intro",
+    "twoColumnsMediaType": "image",
+    "zoomScrollerDark": false,
+    "zoomScrollerGalleryEdgeToEdge": false,
+    "zoomScrollerMatrixGrid": false,
+    "zoomScrollerShowContent": true,
+    "zoomScrollerUnpinned": false
+   },
+   {
+    "_id": "931390b1-daf1-442d-812c-54e8f67bdd3e",
+    "_type": "pageSection",
+    "cardsBackgroundColor": "dark-grey",
+    "cardsTextColor": "white",
+    "ctaButtonIcon": false,
+    "ctaOverlayOpacity": 50,
+    "genesisEnableScrollFx": true,
+    "genesisWhitespaceHeightVh": 600,
+    "headerPaddingTop": true,
+    "heroLeft": {
+     "backgroundMediaType": "image",
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroRight": {
+     "backgroundMediaType": "image",
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroSplitBgImageOverlay": false,
+    "heroSplitContentFadeOnScroll": false,
+    "heroSplitEnableSideWidthHover": true,
+    "heroSplitLayout": "split",
+    "heroSplitShowTitle": false,
+    "heroSplitTextColor": "white",
+    "heroTextAlignment": "centered",
+    "heroToParallaxTextAlignment": "bottom",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "horizontalDragGalleryAutoScroll": true,
+    "horizontalDragGalleryBevelSize": 0.08,
+    "horizontalDragGalleryDragEffect": "scatter",
+    "horizontalScrollGalleryDark": false,
+    "infoBlocksBevelBottomRight": false,
+    "infoBlocksBorderBottom": false,
+    "keyframeSliderSlides": [
+     {
+      "subtitle": "Intake / Control",
+      "title": "We take control of excess and returned inventory at source, bringing structure, speed, and consistency to every load from the moment it enters the system."
+     },
+     {
+      "subtitle": "Process / Movement",
+      "title": "Inventory is assessed, graded, and routed through an integrated network, ensuring products move efficiently into the right markets without delay."
+     },
+     {
+      "subtitle": "Outcome / Value",
+      "title": "We convert obsolete, damaged, and returned inventory back into working capital, delivering consistent recovery at scale."
+     }
+    ],
+    "keyframeSliderVideoAutoplayLoop": true,
+    "keyframeSliderVideoLabelText": "How it works",
+    "keyframeSliderVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-palette-dark-v1.mp4",
+    "keyframeSliderVimeoLoopClipUrl": "https://vimeo.com/1198791380",
+    "keyframeSliderVimeoUrl": "https://vimeo.com/1198789071",
+    "logoGridDark": false,
+    "logoGridExtraPadding": false,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "mapPaddingBottom": 1,
+    "mapPaddingTop": 1,
+    "mapZoom": 15,
+    "newsDark": false,
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "newsRemoveBottomPadding": false,
+    "newsShowNotchTop": true,
+    "newsShowTitle": true,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "productCategoriesButtonIcon": false,
+    "productCategoriesDark": false,
+    "productCategoriesDisableScrollInteraction": false,
+    "productCategoriesFlashCornerBox": false,
+    "scrollSliderVideoLabelText": "Play Video",
+    "sectionType": "keyframe",
+    "showreelHeroShowLogo": false,
+    "smallStackLinkType": "page",
+    "spiralGalleryDark": false,
+    "spiralGalleryIntroAnimation": "none",
+    "spiralGalleryShowTextBefore": false,
+    "storiesAutoScroll": true,
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesRemoveBottomPadding": false,
+    "storiesShowSubtitle": true,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "tabsPaddingBottom": 2,
+    "tabsPaddingTop": 2,
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — How it Works - Keyframes",
+    "titleAndTextDesktopAlignment": "center",
+    "titleAndTextMobileAlignment": "center",
+    "titleAndTextPaddingBottom": true,
+    "titleAndTextPaddingTop": true,
+    "titleAndTextScrambleText": true,
+    "twoColumnsMediaType": "image",
+    "zoomScrollerDark": false,
+    "zoomScrollerGalleryEdgeToEdge": false,
+    "zoomScrollerMatrixGrid": false,
+    "zoomScrollerShowContent": true,
+    "zoomScrollerUnpinned": false
+   },
+   {
+    "_id": "b525a0f9-3dc4-44e8-9b68-d1aebbe3c0a9",
+    "_type": "pageSection",
+    "ctaButtonIcon": false,
+    "heroSplitContentFadeOnScroll": false,
+    "heroSplitLayout": "split",
+    "heroTextAlignment": "centered",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "infoBlocksBorderBottom": false,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "productCategoriesButtonIcon": false,
+    "sectionType": "tabs",
+    "smallStackLinkType": "page",
+    "spiralGalleryDark": false,
+    "spiralGalleryIntroAnimation": "none",
+    "spiralGalleryShowTextBefore": false,
+    "storiesAutoScroll": true,
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesShowSubtitle": true,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "tabsItems": [
+     {
+      "content": [
+       {
+        "_type": "block",
+        "children": [
+         {
+          "_type": "span",
+          "text": "Registix manages the movement of returned and excess inventory from distribution centers into active secondary markets. Programs are structured for velocity, using direct supplier flows, consolidation, or grading as the program requires, to reduce delays and maintain value."
+         }
+        ],
+        "style": "normal"
+       }
+      ],
+      "image": {
+       "asset": {
+        "_id": "image-6f877e1279dd6996811653f4a4bd3defd4c9d4aa-3000x2000-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 2000,
+          "width": 3000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/6f877e1279dd6996811653f4a4bd3defd4c9d4aa-3000x2000.jpg"
+       }
+      },
+      "title": "Reverse Logistics"
+     },
+     {
+      "content": [
+       {
+        "_type": "block",
+        "children": [
+         {
+          "_type": "span",
+          "text": "Inventory is assessed and positioned through structured resale channels to maximize return. By aligning condition, demand, and timing, Registix ensures products are converted back into working capital with consistency and control."
+         }
+        ],
+        "style": "normal"
+       }
+      ],
+      "image": {
+       "asset": {
+        "_id": "image-a6149f8a8feee71bf1b20942507cc88c0f6f3bd6-3000x2000-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 2000,
+          "width": 3000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/a6149f8a8feee71bf1b20942507cc88c0f6f3bd6-3000x2000.jpg"
+       }
+      },
+      "title": "Recovery"
+     },
+     {
+      "content": [
+       {
+        "_type": "block",
+        "children": [
+         {
+          "_type": "span",
+          "text": "Returned products are handled at the source, allowing for faster intake, grading, and redistribution. This reduces unnecessary handling, shortens turnaround times, and improves overall recovery performance."
+         }
+        ],
+        "style": "normal"
+       }
+      ],
+      "image": {
+       "asset": {
+        "_id": "image-bb4720383cc9ad221763a94b3663ffc9b1782fd6-3000x2000-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 2000,
+          "width": 3000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/bb4720383cc9ad221763a94b3663ffc9b1782fd6-3000x2000.jpg"
+       }
+      },
+      "title": "Direct Returns"
+     }
+    ],
+    "tabsLeftBackground": "white",
+    "tabsLeftBackgroundMobile": "light-grey",
+    "tabsPaddingBottom": 1,
+    "tabsPaddingBottomMobile": 0.5,
+    "tabsPaddingTop": 1,
+    "tabsPaddingTopMobile": 1.5,
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Tabs",
+    "twoColumnsMediaType": "image",
+    "zoomScrollerDark": false,
+    "zoomScrollerGalleryEdgeToEdge": false,
+    "zoomScrollerMatrixGrid": false,
+    "zoomScrollerShowContent": true
+   },
+   {
+    "_id": "b8042973-1a1f-4992-a521-1d604786d397",
+    "_type": "pageSection",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogos": [
+     {
+      "asset": {
+       "_id": "image-3498e7edf154ef427b79f7b294c3e9ecf3858438-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/3498e7edf154ef427b79f7b294c3e9ecf3858438-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-636bf7e8cfbfc829b31a7061d89313610a1a3e4c-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/636bf7e8cfbfc829b31a7061d89313610a1a3e4c-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-1bcd6a603b88cee059320e6e8bddd8898b3053fd-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/1bcd6a603b88cee059320e6e8bddd8898b3053fd-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-6970be55b856a207f41b9aec0f6f541cb7df1643-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/6970be55b856a207f41b9aec0f6f541cb7df1643-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-8cfe0ab4bd26e2e5fc93b8002a65c0c73697e171-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/8cfe0ab4bd26e2e5fc93b8002a65c0c73697e171-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-91b51e663bddca2654635954d184347825710418-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/91b51e663bddca2654635954d184347825710418-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-56e6a6d55ae55e09e9d799ae97b5b647c2265bc2-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/56e6a6d55ae55e09e9d799ae97b5b647c2265bc2-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-79af6a67a325426ba681209a76b6c47fa0489cbb-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/79af6a67a325426ba681209a76b6c47fa0489cbb-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-b8a4ddee17c4386a491c06e05250423c2905c87f-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/b8a4ddee17c4386a491c06e05250423c2905c87f-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-830ae06c5a1a000d5003acd57890dac87c1a5e0f-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/830ae06c5a1a000d5003acd57890dac87c1a5e0f-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-874e3dea0b0cbc57d6660e8cbcdb868a63641a2e-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/874e3dea0b0cbc57d6660e8cbcdb868a63641a2e-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-dbb511acc4c41bb420a6d7fbedab9c6c8887f73c-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/dbb511acc4c41bb420a6d7fbedab9c6c8887f73c-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-4edeb332907b22f539cfa71aa7a3300c32f143e2-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/4edeb332907b22f539cfa71aa7a3300c32f143e2-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-779571efa7213015f0c93e131bd92a4c62fddbc0-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/779571efa7213015f0c93e131bd92a4c62fddbc0-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-397b9cca48658966fb0d5e3f9b3ab4dede8b6fd6-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/397b9cca48658966fb0d5e3f9b3ab4dede8b6fd6-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-e47efd576093e0d0d366d9bd1286d9769166cebd-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/e47efd576093e0d0d366d9bd1286d9769166cebd-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-f028ddd7fe5ce3197f61e2f882f42498b84af4a9-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/f028ddd7fe5ce3197f61e2f882f42498b84af4a9-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-3f9b3690ace8a011c9e1dbc547ac384d30769326-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/3f9b3690ace8a011c9e1dbc547ac384d30769326-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-1abe633b86d3e2baf2a0a6cdddc406a78eeae93f-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/1abe633b86d3e2baf2a0a6cdddc406a78eeae93f-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-dc4052c3fc0a03bd4bbe34a5f2cc019c633f80c1-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/dc4052c3fc0a03bd4bbe34a5f2cc019c633f80c1-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-fa81845f19c5aaf5d09aaf84f17f847d7a784f33-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/fa81845f19c5aaf5d09aaf84f17f847d7a784f33-600x400.svg"
+      }
+     },
+     {
+      "asset": {
+       "_id": "image-220e6a6d3ead53a1f227efac924ee2e10bea2c7e-600x400-svg",
+       "metadata": {
+        "dimensions": {
+         "height": 400,
+         "width": 600
+        }
+       },
+       "url": "https://cdn.sanity.io/images/uuzbe0e0/production/220e6a6d3ead53a1f227efac924ee2e10bea2c7e-600x400.svg"
+      }
+     }
+    ],
+    "logoMarqueeLogosSource": "brands",
+    "logoMarqueeTitle": "Leading brands recovering with Registix",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "sectionType": "logoMarquee",
+    "smallStackLinkType": "page",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesStackIntroLinkType": "page",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Logo Crisscross"
+   },
+   {
+    "_id": "aeacbef1-2159-41b5-9df1-f062b5809327",
+    "_type": "pageSection",
+    "logoGridLogosSource": "brands",
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "sectionType": "testimonials",
+    "smallStackLinkType": "page",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesStackIntroLinkType": "page",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonials": [
+     {
+      "company": "OPE Manufacturer",
+      "dateReviewed": "2026-04-07",
+      "largeImage": {
+       "asset": {
+        "_id": "image-5df4232d2909340cfdf2b5444c8469aa20a67035-917x780-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 780,
+          "width": 917
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/5df4232d2909340cfdf2b5444c8469aa20a67035-917x780.jpg"
+       }
+      },
+      "name": "Husqvarna Global Corporation",
+      "quote": "Across 13 store conversions, Registix coordinated the removal, warehousing, and resale of competitive inventory — allowing a clean transition to Husqvarna product without a day of operational disruption. A critical enabler of this win and a benchmark for future dealer conversions.",
+      "rating": 5
+     },
+     {
+      "company": "Fortune 100 Retail Partner",
+      "dateReviewed": "2025-08-29",
+      "largeImage": {
+       "asset": {
+        "_id": "image-cd508eb0eea53f2705e15bc767dbe81624ff39ea-2000x1118-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 1118,
+          "width": 2000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/cd508eb0eea53f2705e15bc767dbe81624ff39ea-2000x1118.jpg"
+       }
+      },
+      "name": "Senior Manager - Returns",
+      "quote": "We look for partners who challenge the status quo, drive results, and bring innovation to our reverse supply chain. Registix delivers, time and time again.",
+      "rating": 5
+     },
+     {
+      "company": "Fortune 500 Retail Partner",
+      "dateReviewed": "2025-08-07",
+      "largeImage": {
+       "asset": {
+        "_id": "image-5c1b4b6e8b79c74569a4eeb90cdd28a6ca71cde5-2000x1197-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 1197,
+          "width": 2000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/5c1b4b6e8b79c74569a4eeb90cdd28a6ca71cde5-2000x1197.jpg"
+       }
+      },
+      "name": "Reverse Logistics Manager",
+      "quote": "Registix has been a monumental partner in driving results for our reverse logistics efforts across Major Appliances and other core categories. Speed, execution, and recovery aren't just catch phrases, it's what they bring to the table every day.",
+      "rating": 5
+     },
+     {
+      "company": "Husqvarna Group",
+      "dateReviewed": "2024-08-01",
+      "largeImage": {
+       "asset": {
+        "_id": "image-0b67f3bde8c04b3b6bfa7096716eed263a76bf05-1200x630-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 630,
+          "width": 1200
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/0b67f3bde8c04b3b6bfa7096716eed263a76bf05-1200x630.jpg"
+       }
+      },
+      "name": "Joseph Carper, Director of Sales",
+      "quote": "Throughout our partnership, Registix has consistently demonstrated outstanding support and a commitment to collaboration that truly sets them apart. Their dedication to our success has been evident since day one, and their expertise and responsiveness played a pivotal role in delivering results.",
+      "rating": 5
+     }
+    ],
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 10000,
+    "testimonialsPaddingBottom": 1.5,
+    "testimonialsPaddingTop": 1.5,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Testimonials"
+   },
+   {
+    "_id": "e4299498-0e02-4eba-bfbd-771a8e071677",
+    "_type": "pageSection",
+    "cardsBackgroundColor": "dark-grey",
+    "cardsTextColor": "white",
+    "ctaButtonIcon": false,
+    "genesisEnableScrollFx": true,
+    "genesisWhitespaceHeightVh": 600,
+    "headerPaddingTop": true,
+    "heroLeft": {
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroRight": {
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroSplitContentFadeOnScroll": false,
+    "heroSplitLayout": "split",
+    "heroSplitShowTitle": false,
+    "heroSplitTextColor": "white",
+    "heroTextAlignment": "centered",
+    "heroToParallaxTextAlignment": "bottom",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "horizontalDragGalleryAutoScroll": true,
+    "horizontalDragGalleryBevelSize": 0.08,
+    "horizontalDragGalleryDragEffect": "scatter",
+    "infoBlocksBevelBottomRight": false,
+    "infoBlocksBorderBottom": false,
+    "logoGridDark": false,
+    "logoGridExtraPadding": false,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "newsRemoveBottomPadding": false,
+    "newsShowTitle": true,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "productCategories": [
+     {
+      "description": "Large household appliances including salvage, customer returns, scratch and dent, or new in box.",
+      "listItems": "Refrigerators\nWashing machines\nDryers\nDishwashers\nOvens, Ranges, Cooktops\nFreezers",
+      "model": {
+       "_id": "9a085f97-a602-4a66-b1bd-9528aa84db01",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-fridge-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-32b60e1d523238b83a97a07175edcd22292329ce-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/32b60e1d523238b83a97a07175edcd22292329ce.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-31d445bde07ca68f3e1261f1d49a40564bfbb370-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/31d445bde07ca68f3e1261f1d49a40564bfbb370-1400x1400.jpg"
+        }
+       },
+       "title": "Fridge"
+      },
+      "title": "Major Appliances"
+     },
+     {
+      "description": "Professional and consumer-grade power tools and equipment, including individual units and palletized assortments from major brands.",
+      "listItems": "Drills and drivers\nCombo kits\nSaws (circular, reciprocating, mitre)\nGrinders and sanders\nTool storage and accessories",
+      "model": {
+       "_id": "09dd7079-d990-4cf2-bfa7-7e04f78e4595",
+       "darkVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-palette-dark-v1.mp4",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-palette-v1.mp4",
+       "mobileDarkVideo": {
+        "asset": {
+         "_id": "file-41a5fb8610d9f065597fad268f2db12af83554a5-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/41a5fb8610d9f065597fad268f2db12af83554a5.mp4"
+        }
+       },
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-4364f0282e1382484fe23cc5444905178b34608a-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/4364f0282e1382484fe23cc5444905178b34608a.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-e88ea7ee32c667975f676589bcae8f8e442b5316-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/e88ea7ee32c667975f676589bcae8f8e442b5316-1400x1400.jpg"
+        }
+       },
+       "title": "Palette of Boxes"
+      },
+      "title": "Hardware & Tools"
+     },
+     {
+      "description": "Outdoor power equipment from leading brands, palletized and ready for resale or refurbishment, including both individual units and mixed loads.",
+      "listItems": "Lawn mowers\nString trimmers\nLeaf blowers\nChainsaws\nPressure washers\nMixed OPE pallets",
+      "model": {
+       "_id": "9b189503-21ec-4169-a339-414711659a2c",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-strimmers-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-981e9bdf1e3dc7e355658db3714d591b7aeee9eb-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/981e9bdf1e3dc7e355658db3714d591b7aeee9eb.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-e02ac9fd906a389f709bb6e24252d934253fa6f7-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/e02ac9fd906a389f709bb6e24252d934253fa6f7-1400x1400.jpg"
+        }
+       },
+       "title": "Strimmers"
+      },
+      "title": "Outdoor Power Equipment"
+     },
+     {
+      "description": "Mixed loads combining multiple product categories, providing a broad range of inventory suited for resale, liquidation, or secondary market distribution.",
+      "listItems": "Tools and hardware\nLawn and garden items\nFurniture and home goods\nConsumer electronics\nSeasonal items\nMixed retail returns",
+      "model": {
+       "_id": "03a48433-83e7-4524-8cda-a706aa1f7220",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-gm-pallet.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-3be850aa411298ac2f9b2a26b11a569293bec5eb-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/3be850aa411298ac2f9b2a26b11a569293bec5eb.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-b92e0879d8e722fbd4fdea52348bcf95cd71cf32-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/b92e0879d8e722fbd4fdea52348bcf95cd71cf32-1400x1400.jpg"
+        }
+       },
+       "title": "GM Palette"
+      },
+      "title": "General Merchandise"
+     },
+     {
+      "description": "Palletized small appliances across kitchen and home categories in varying conditions.",
+      "listItems": "Microwaves\nCoffee machines\nToaster ovens\nAir fryers\nSpace heaters\nBlenders and mixers",
+      "model": {
+       "_id": "5121cf10-c11d-4029-a0f5-605a2cf79d14",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-coffee-machine-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-dcea84431368683d18021f1941e4a83e392ac4cf-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/dcea84431368683d18021f1941e4a83e392ac4cf.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-c14af81a44948a99d0587ec30b01edf22f548911-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/c14af81a44948a99d0587ec30b01edf22f548911-1400x1400.jpg"
+        }
+       },
+       "title": "Coffee Machine"
+      },
+      "title": "Small Appliances"
+     },
+     {
+      "description": "Seasonal outdoor products designed for patio, garden, and exterior use, typically sold in bulk or mixed loads.",
+      "listItems": "Patio furniture sets\nFire pits\nOutdoor heaters\nUmbrellas and shade systems\nBBQ grills and accessories",
+      "model": {
+       "_id": "e1499135-bc89-42a3-a9a2-10a9c724f8ad",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-grill-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-63b89bb8c192a03f56654ac4a0fb33058a90b303-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/63b89bb8c192a03f56654ac4a0fb33058a90b303.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-61c0ecb7b22493214e8741e1870bad6f239cccc4-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/61c0ecb7b22493214e8741e1870bad6f239cccc4-1400x1400.jpg"
+        }
+       },
+       "title": "Grill"
+      },
+      "title": "Outdoor Seasonal"
+     },
+     {
+      "description": "Furniture inventory across home, office, and outdoor categories, including customer returns, overstock, and new in box items available as individual pieces or palletized loads.",
+      "listItems": "Sofas\nSectionals\nOutdoor Furniture\nDining\nAccessories\nand more...",
+      "model": {
+       "_id": "12b96fae-f6c5-40d4-88f3-021ebcfddc28",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-couch-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-1edb5a0a2a7b5f91dce36dc748c4c5a179aef2f5-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/1edb5a0a2a7b5f91dce36dc748c4c5a179aef2f5.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-72a53851ad02b22eb9f48eb251e0b88a4e488593-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/72a53851ad02b22eb9f48eb251e0b88a4e488593-1400x1400.jpg"
+        }
+       },
+       "title": "Couch"
+      },
+      "title": "Furniture"
+     },
+     {
+      "description": "Large, durable equipment requiring specialist handling and transport, suited for resale, refurbishment, or parts recovery.",
+      "listItems": "Golf carts\nUtility vehicles\nLarge machinery units\nIndustrial equipment\nBulk heavy-load inventory",
+      "model": {
+       "_id": "0aa6d64b-8a2d-4976-aaea-05b21fdd47af",
+       "lightVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/model-excavator-v1.mp4",
+       "mobileLightVideo": {
+        "asset": {
+         "_id": "file-9434ecc965d4dcb7709c61028edfdf251a03e4f8-mp4",
+         "url": "https://cdn.sanity.io/files/uuzbe0e0/production/9434ecc965d4dcb7709c61028edfdf251a03e4f8.mp4"
+        }
+       },
+       "posterImage": {
+        "asset": {
+         "_id": "image-30d14da6f468b458f0e35331afc57e8d1834fc05-1400x1400-jpg",
+         "metadata": {
+          "dimensions": {
+           "height": 1400,
+           "width": 1400
+          }
+         },
+         "url": "https://cdn.sanity.io/images/uuzbe0e0/production/30d14da6f468b458f0e35331afc57e8d1834fc05-1400x1400.jpg"
+        }
+       },
+       "title": "Excavator"
+      },
+      "title": "Heavy Equipment"
+     }
+    ],
+    "productCategoriesButtonIcon": false,
+    "productCategoriesDark": false,
+    "productCategoriesDisableScrollInteraction": false,
+    "productCategoriesPreselectedApplicationType": "buyer",
+    "productCategoriesTitle": "Core categories we move",
+    "sectionType": "productCategoriesAccordion",
+    "showreelHeroShowLogo": false,
+    "smallStackLinkType": "page",
+    "spiralGalleryDark": false,
+    "spiralGalleryIntroAnimation": "none",
+    "spiralGalleryShowTextBefore": false,
+    "storiesAutoScroll": true,
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesRemoveBottomPadding": false,
+    "storiesShowSubtitle": true,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Buyers — Categories we move",
+    "titleAndTextPaddingBottom": true,
+    "titleAndTextPaddingTop": true,
+    "twoColumnsMediaType": "image",
+    "zoomScrollerDark": false,
+    "zoomScrollerGalleryEdgeToEdge": false,
+    "zoomScrollerMatrixGrid": false,
+    "zoomScrollerShowContent": true,
+    "zoomScrollerUnpinned": false
+   },
+   {
+    "_id": "374563e5-b0b8-4043-af19-64ee1e1f6fc7",
+    "_type": "pageSection",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "sectionType": "stories",
+    "smallStackLinkType": "page",
+    "storiesAutoScroll": true,
+    "storiesCategory": "partnerships",
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 1.5,
+    "storiesPaddingTop": 1.5,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "storiesTitle": "Moving the Industry Forward",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Stories"
+   },
+   {
+    "_id": "db961da8-3638-45ee-8077-be6e61c3efe8",
+    "_type": "pageSection",
+    "cardsBackgroundColor": "dark-grey",
+    "cardsTextColor": "white",
+    "ctaButtonIcon": false,
+    "ctaOverlayOpacity": 50,
+    "depthCarouselDark": false,
+    "depthCarouselGalleryEdgeToEdge": false,
+    "depthCarouselShowContent": true,
+    "genesisEnableScrollFx": true,
+    "genesisWhitespaceHeightVh": 600,
+    "headerPaddingTop": true,
+    "heroLeft": {
+     "backgroundMediaType": "image",
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroRight": {
+     "backgroundMediaType": "image",
+     "buttonDisplay": "click_anywhere",
+     "buttonIcon": false
+    },
+    "heroSplitBgImageOverlay": false,
+    "heroSplitContentFadeOnScroll": false,
+    "heroSplitEnableSideWidthHover": true,
+    "heroSplitLayout": "split",
+    "heroSplitShowTitle": false,
+    "heroSplitTextColor": "white",
+    "heroTextAlignment": "centered",
+    "heroToParallaxTextAlignment": "bottom",
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "horizontalDragGalleryAutoScroll": true,
+    "horizontalDragGalleryBevelSize": 0.08,
+    "horizontalDragGalleryDragEffect": "scatter",
+    "horizontalScrollGalleryDark": false,
+    "infoBlocksBevelBottomRight": false,
+    "infoBlocksBorderBottom": false,
+    "keyframeSliderVideoAutoplayLoop": false,
+    "keyframeSliderVideoLabelText": "Play Video",
+    "logoGridDark": false,
+    "logoGridExtraPadding": false,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "mapPaddingBottom": 1,
+    "mapPaddingTop": 1,
+    "mapZoom": 15,
+    "newsDark": false,
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "newsRemoveBottomPadding": false,
+    "newsShowNotchTop": true,
+    "newsShowTitle": true,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "productCategoriesButtonIcon": false,
+    "productCategoriesDark": false,
+    "productCategoriesDisableScrollInteraction": false,
+    "productCategoriesFlashCornerBox": false,
+    "scrollSliderVideoLabelText": "Play Video",
+    "sectionType": "smallStack",
+    "showreelHeroShowLogo": false,
+    "smallStackButtonText": "Explore partnerships",
+    "smallStackDark": false,
+    "smallStackDescription": [
+     {
+      "_type": "block",
+      "children": [
+       {
+        "_type": "span",
+        "text": "Business is a sport. Global brands. NASCAR. The Carolina Panthers. They work with Registix because performance matters."
+       }
+      ],
+      "style": "normal"
+     }
+    ],
+    "smallStackGalleryEdgeToEdge": false,
+    "smallStackItems": [
+     {
+      "image": {
+       "asset": {
+        "_id": "image-158e83816c538ea93318bd11886e1df98ecf7f49-4908x3292-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 3292,
+          "width": 4908
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/158e83816c538ea93318bd11886e1df98ecf7f49-4908x3292.jpg"
+       }
+      },
+      "label": "Carolina Panthers",
+      "mediaType": "image",
+      "ratio": "square",
+      "x": 0,
+      "y": 0
+     },
+     {
+      "image": {
+       "asset": {
+        "_id": "image-1dbe12cd710e5e857fb4a24f28694975912062a1-2382x1768-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 1768,
+          "width": 2382
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/1dbe12cd710e5e857fb4a24f28694975912062a1-2382x1768.jpg"
+       }
+      },
+      "label": "JR Motorsports",
+      "mediaType": "image",
+      "ratio": "square",
+      "x": 0,
+      "y": 0
+     },
+     {
+      "image": {
+       "asset": {
+        "_id": "image-a40b41b9abef75e0a4fdda6d0fc1435d873add5b-1200x1200-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 1200,
+          "width": 1200
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/a40b41b9abef75e0a4fdda6d0fc1435d873add5b-1200x1200.jpg"
+       }
+      },
+      "label": "Registix Reserve",
+      "mediaType": "image",
+      "ratio": "square",
+      "x": 0,
+      "y": 0
+     },
+     {
+      "image": {
+       "asset": {
+        "_id": "image-5d416e134d99dadcf4f3e0fdad517dc2e6dc87c9-2000x1333-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 1333,
+          "width": 2000
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/5d416e134d99dadcf4f3e0fdad517dc2e6dc87c9-2000x1333.jpg"
+       }
+      },
+      "label": "Charlotte FC",
+      "mediaType": "image",
+      "ratio": "square",
+      "x": 0,
+      "y": 0
+     },
+     {
+      "image": {
+       "asset": {
+        "_id": "image-f6ea09695d2957f71df7f1c38dd76be95a665911-3072x4096-jpg",
+        "metadata": {
+         "dimensions": {
+          "height": 4096,
+          "width": 3072
+         }
+        },
+        "url": "https://cdn.sanity.io/images/uuzbe0e0/production/f6ea09695d2957f71df7f1c38dd76be95a665911-3072x4096.jpg"
+       }
+      },
+      "label": "Panthers Golf Classic",
+      "mediaType": "image",
+      "ratio": "square",
+      "x": 0,
+      "y": 0
+     }
+    ],
+    "smallStackLink": {
+     "slug": "partnerships"
+    },
+    "smallStackLinkType": "page",
+    "smallStackShowContent": true,
+    "smallStackSubtitle": "Partnerships",
+    "spiralGalleryDark": false,
+    "spiralGalleryIntroAnimation": "none",
+    "spiralGalleryShowTextBefore": false,
+    "storiesAutoScroll": true,
+    "storiesDragEffect": "scatter",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesRemoveBottomPadding": false,
+    "storiesShowSubtitle": true,
+    "storiesShowTitle": true,
+    "storiesStackIntroLinkType": "page",
+    "tabsDark": false,
+    "tabsPaddingBottom": 2,
+    "tabsPaddingTop": 2,
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — Partnerships New",
+    "titleAndTextDesktopAlignment": "center",
+    "titleAndTextMobileAlignment": "center",
+    "titleAndTextPaddingBottom": true,
+    "titleAndTextPaddingTop": true,
+    "titleAndTextScrambleText": true,
+    "twoColumnsMediaType": "image",
+    "zoomScrollerDark": false,
+    "zoomScrollerGalleryEdgeToEdge": false,
+    "zoomScrollerMatrixGrid": false,
+    "zoomScrollerShowContent": true,
+    "zoomScrollerUnpinned": false
+   },
+   {
+    "_id": "6d4f56fe-fb15-407e-a06d-e56ccda86c3e",
+    "_type": "pageSection",
+    "ctaBackgroundVimeoUrl": "https://vimeo.com/1196928217?share=copy&fl=sv&fe=ci",
+    "ctaButtonIcon": true,
+    "ctaButtonText": "Join the network",
+    "ctaLink": {
+     "slug": {
+      "_type": "slug",
+      "current": "contact"
+     }
+    },
+    "ctaSubtitle": [
+     {
+      "_type": "block",
+      "children": [
+       {
+        "_type": "span",
+        "text": "Let’s move your business forward"
+       }
+      ],
+      "style": "normal"
+     }
+    ],
+    "highlightFade": 0.2,
+    "highlightScrollEnd": "center 40%",
+    "highlightScrollStart": "top 90%",
+    "highlightStagger": 0.01,
+    "logoGridLogosSource": "brands",
+    "logoGridShuffle": false,
+    "logoMarqueeLogosSource": "brands",
+    "newsPaddingBottom": 1,
+    "newsPaddingTop": 1,
+    "partnershipsStackPaddingBottom": 2,
+    "partnershipsStackPaddingTop": 2,
+    "sectionType": "cta",
+    "smallStackLinkType": "page",
+    "storiesPaddingBottom": 2,
+    "storiesPaddingTop": 1,
+    "storiesStackIntroLinkType": "page",
+    "teamPaddingBottom": 1,
+    "teamPaddingTop": 1,
+    "testimonialsAutoplay": true,
+    "testimonialsAutoplayDuration": 5000,
+    "testimonialsPaddingBottom": 1,
+    "testimonialsPaddingTop": 1,
+    "textPaddingBottom": 1,
+    "textPaddingTop": 1,
+    "title": "Home — CTA"
+   }
+  ],
+  "slug": "home",
+  "stories": [
+   {
+    "_id": "6da798f6-f54d-483d-b95c-3b32493f0e23",
+    "_type": "story",
+    "aspectRatio": "tall",
+    "category": "partnerships",
+    "image": {
+     "asset": {
+      "_id": "image-09debcd137884259236a5bbe8f9e52ded4b05cc2-1450x1915-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1915,
+        "width": 1450
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/09debcd137884259236a5bbe8f9e52ded4b05cc2-1450x1915.jpg"
+     }
+    },
+    "storyType": "image"
+   },
+   {
+    "_id": "92086995-8151-442c-b669-1afdfc7e5b0c",
+    "_type": "story",
+    "aspectRatio": "tall",
+    "category": "partnerships",
+    "description": "Yesterday was bigger than golf. Registix × Carolina Panthers x Golf Classic. \nLeaders, operators, competitors, and builders all in one place moving the game forward.",
+    "link": "https://www.linkedin.com/posts/registix_great-partnerships-start-on-the-banner-but-activity-7459950499153293312-zBjk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBZ1iYBhfF9uGEur4QrmSp5W1EDq6Otlrk",
+    "linkTitle": "View on LinkedIn",
+    "newsImage": {
+     "asset": {
+      "_id": "image-73e8b64e6e425085d53a02a6d63bd858090cecec-1280x2274-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 2274,
+        "width": 1280
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/73e8b64e6e425085d53a02a6d63bd858090cecec-1280x2274.jpg"
+     }
+    },
+    "storyType": "news",
+    "title": "Great partnerships extend beyond the green. "
+   },
+   {
+    "_id": "95e19a3f-2c98-495b-89df-6ce4e1ab20fa",
+    "_type": "story",
+    "aspectRatio": "short",
+    "category": "partnerships",
+    "description": "Congrats to the WeatherTech® primary on bringing home another W with Registix riding shotgun. A beautiful site seeing hashtag#ConnorZilisch & hashtag#ParkerKligerman work together and bring home another one for JR Motorsports.",
+    "link": "https://www.linkedin.com/posts/registix_connorzilisch-parkerkligerman-registix-activity-7365038649496719360-Gn-g?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBZ1iYBhfF9uGEur4QrmSp5W1EDq6Otlrk",
+    "linkTitle": "Discover on LinkedIn",
+    "newsImage": {
+     "asset": {
+      "_id": "image-39fc5595130ff0838499dd3769f4f024bb0f0c81-1206x1195-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1195,
+        "width": 1206
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/39fc5595130ff0838499dd3769f4f024bb0f0c81-1206x1195.jpg"
+     }
+    },
+    "storyType": "news",
+    "title": "When our partners rise to the occasion, we rise with 'em. "
+   },
+   {
+    "_id": "b71cee62-4b29-46e7-b78c-8e73664e64dd",
+    "_type": "story",
+    "category": "partnerships",
+    "image": {
+     "asset": {
+      "_id": "image-dcb4988fd390a3533f89855f48c44795e3e46725-1500x1500-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1500,
+        "width": 1500
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/dcb4988fd390a3533f89855f48c44795e3e46725-1500x1500.jpg"
+     }
+    },
+    "storyType": "image"
+   },
+   {
+    "_id": "dda1839b-a0f1-4010-8154-1f8b13aa476b",
+    "_type": "story",
+    "aspectRatio": "short",
+    "categories": [
+     "home",
+     "partnerships"
+    ],
+    "image": {
+     "asset": {
+      "_id": "image-d6284cd49243ed781f08bcd60d54dd22850a1368-800x990-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 990,
+        "width": 800
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/d6284cd49243ed781f08bcd60d54dd22850a1368-800x990.jpg"
+     }
+    },
+    "storyType": "image"
+   },
+   {
+    "_id": "f549c001-f473-4c61-a533-4b4f2d4bb504",
+    "_type": "story",
+    "aspectRatio": "tall",
+    "categories": [
+     "home",
+     "partnerships"
+    ],
+    "storyType": "video",
+    "video": {
+     "asset": {
+      "_id": "file-04c5b797dcf8ff8e33f32773eb10e19c1e5c7e96-mp4",
+      "url": "https://cdn.sanity.io/files/uuzbe0e0/production/04c5b797dcf8ff8e33f32773eb10e19c1e5c7e96.mp4"
+     }
+    }
+   },
+   {
+    "_id": "b2efb5f7-575a-4e3e-b378-cc9ad5fbe69d",
+    "_type": "story",
+    "aspectRatio": "square",
+    "category": "partnerships",
+    "description": "From the field to the city, we’re proud to take our place alongside two of Charlotte’s greatest legacies.",
+    "link": "https://www.linkedin.com/posts/registix_keeppounding-forthecrown-registix-activity-7372430268114288640-TTyL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBZ1iYBhfF9uGEur4QrmSp5W1EDq6Otlrk",
+    "linkTitle": "Read more",
+    "newsImage": {
+     "asset": {
+      "_id": "image-c642299bf3413b7f060bfb3eda401beeabbf7621-1280x1919-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1919,
+        "width": 1280
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/c642299bf3413b7f060bfb3eda401beeabbf7621-1280x1919.jpg"
+     }
+    },
+    "storyType": "news",
+    "title": "Official Partner of the Carolina Panthers & Charlotte FC."
+   },
+   {
+    "_id": "90c631ae-23a4-44b9-b683-edb922969f2b",
+    "_type": "story",
+    "aspectRatio": "square",
+    "category": "partnerships",
+    "description": "CHARLOTTE – Today, Registix, a reverse logistics and liquidation company based in Cornelius, N.C., teamed up with Tepper Sports & Entertainment to unveil the Registix Reserve, a re-imagined premium space within Bank of America Stadium that includes the former Platinum Access entrance near North Gate and The Vault.",
+    "link": "https://www.panthers.com/news/tepper-sports-entertainment-and-registix-team-up-to-unveil-the-registix-reserve-at-bank-of-america-stadium",
+    "linkTitle": "Read the article",
+    "newsImage": {
+     "asset": {
+      "_id": "image-50f534fae53bc97896228ab1f181f380ccb1eccf-2560x1440-webp",
+      "metadata": {
+       "dimensions": {
+        "height": 1440,
+        "width": 2560
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/50f534fae53bc97896228ab1f181f380ccb1eccf-2560x1440.webp"
+     }
+    },
+    "storyType": "news",
+    "title": "Tepper Sports & Entertainment and Registix team up to unveil the Registix Reserve at Bank of America Stadium"
+   },
+   {
+    "_id": "be9084e2-8bd3-45fa-9c1e-6968c42df090",
+    "_type": "story",
+    "aspectRatio": "square",
+    "category": "partnerships",
+    "description": "Congrats to the WeatherTech® primary on bringing home another W with Registix riding shotgun. A beautiful site seeing Connor Zilisch &  Parker Kligerman work together and bring home another one for JR Motorsports. What a season to behold. Momentum on all accounts. No signs of slowing down. ",
+    "link": "https://www.linkedin.com/posts/registix_connorzilisch-parkerkligerman-registix-activity-7365038649496719360-Gn-g?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBZ1iYBhfF9uGEur4QrmSp5W1EDq6Otlrk",
+    "linkTitle": "Discover More",
+    "newsImage": {
+     "asset": {
+      "_id": "image-39fc5595130ff0838499dd3769f4f024bb0f0c81-1206x1195-jpg",
+      "metadata": {
+       "dimensions": {
+        "height": 1195,
+        "width": 1206
+       }
+      },
+      "url": "https://cdn.sanity.io/images/uuzbe0e0/production/39fc5595130ff0838499dd3769f4f024bb0f0c81-1206x1195.jpg"
+     }
+    },
+    "storyType": "news",
+    "title": "When our partners rise to the occasion, we rise with 'em."
+   }
+  ],
+  "title": "Home"
+ },
+ "siteSettings": {
+  "copyright": "©[year] Registix",
+  "disablePreloader": false,
+  "disablePreloaderSecondStage": true,
+  "enableSmoothScroll": true,
+  "facebookShareImage": {
+   "asset": {
+    "_id": "image-5a31eb23dff799a3aabf2e060325a7e53c2b6b5b-1200x630-png",
+    "url": "https://cdn.sanity.io/images/uuzbe0e0/production/5a31eb23dff799a3aabf2e060325a7e53c2b6b5b-1200x630.png"
+   }
+  },
+  "favicon": {
+   "asset": {
+    "_id": "image-03c5458a4e96077f7d38870314f2981efb793499-200x200-png",
+    "extension": "png",
+    "url": "https://cdn.sanity.io/images/uuzbe0e0/production/03c5458a4e96077f7d38870314f2981efb793499-200x200.png"
+   }
+  },
+  "footerMenus": [
+   {
+    "content": [
+     {
+      "_type": "block",
+      "children": [
+       {
+        "_type": "span",
+        "text": "10402 Bailey Rd,\n#501, Cornelius, \nNC 28031"
+       }
+      ],
+      "style": "normal"
+     }
+    ],
+    "link": {
+     "type": "url",
+     "url": "https://www.google.com/maps/place/Registix/data=!4m2!3m1!1s0x0:0xa3bf5ce071184bb5?sa=X&ved=1t:2428&ictx=111"
+    },
+    "sourceType": "richText",
+    "title": "Find us"
+   },
+   {
+    "menu": {
+     "items": [
+      {
+       "link": {
+        "type": "url",
+        "url": "https://www.instagram.com/registix/"
+       },
+       "text": "Instagram"
+      },
+      {
+       "link": {
+        "type": "url",
+        "url": "https://www.linkedin.com/company/registix"
+       },
+       "text": "LinkedIn"
+      },
+      {
+       "link": {
+        "type": "url",
+        "url": "https://www.facebook.com/RegistixRLP/"
+       },
+       "text": "Facebook"
+      }
+     ]
+    },
+    "sourceType": "menu",
+    "title": "Connect"
+   },
+   {
+    "menu": {
+     "items": [
+      {
+       "link": {
+        "page": {
+         "slug": {
+          "current": "vendors"
+         }
+        },
+        "type": "page"
+       },
+       "text": "For Vendors"
+      },
+      {
+       "link": {
+        "page": {
+         "slug": {
+          "current": "buyers"
+         }
+        },
+        "type": "page"
+       },
+       "text": "For Buyers"
+      },
+      {
+       "link": {
+        "page": {
+         "slug": {
+          "current": "partnerships"
+         }
+        },
+        "type": "page"
+       },
+       "text": "Partnerships"
+      },
+      {
+       "link": {
+        "type": "knowledge",
+        "url": "#"
+       },
+       "text": "How it Works"
+      },
+      {
+       "link": {
+        "type": "url",
+        "url": "https://blueprint.registix.com/"
+       },
+       "text": "Blueprint"
+      }
+     ]
+    },
+    "sourceType": "menu",
+    "title": "Let's Work"
+   },
+   {
+    "menu": {
+     "items": [
+      {
+       "link": {
+        "page": {
+         "slug": {
+          "current": "about"
+         }
+        },
+        "type": "page"
+       },
+       "text": "About"
+      },
+      {
+       "link": {
+        "type": "news"
+       },
+       "text": "Newsroom"
+      },
+      {
+       "link": {
+        "type": "url",
+        "url": "https://careers.registix.com"
+       },
+       "text": "Careers"
+      },
+      {
+       "link": {
+        "page": {
+         "slug": {
+          "current": "contact"
+         }
+        },
+        "type": "page"
+       },
+       "text": "Contact"
+      }
+     ]
+    },
+    "sourceType": "menu",
+    "title": "Company"
+   }
+  ],
+  "footerTagline": "The Nation's Largest Liquidator of Home Improvement and Appliances",
+  "globalCtaButtonLabel": "Get in touch",
+  "globalCtaLink": {
+   "page": {
+    "slug": {
+     "current": "contact"
+    }
+   },
+   "type": "page"
+  },
+  "globalLearnMoreLabel": "Learn more",
+  "googleTagManagerId": "GTM-TJX79B3Q",
+  "jsonLdOrganization": true,
+  "jsonLdWebSite": true,
+  "logoSvg": "<svg id=\"b\" data-name=\"Layer 3\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1348.07\" height=\"175\" viewBox=\"0 0 134.81 17.5\">\n  <rect x=\"60.69\" y=\"0\" width=\"3.85\" height=\"17.49\" />\n  <rect x=\"109.25\" y=\"0\" width=\"3.85\" height=\"17.49\"/>\n  <polygon points=\"134.81 0 129.82 0 125.12 5.72 120.42 0 115.43 0 122.62 8.75 115.43 17.49 120.42 17.49 125.12 11.78 129.82 17.49 134.81 17.49 127.61 8.75 134.81 0\"/>\n  <path d=\"M14,5.35c0,.81-.68,1.47-1.48,1.47h-5.81s-.06,0-.09,0l-2.74,2.5v-2.5h0v-2.84c.04-.08.12-.13.22-.13h8.43c.81,0,1.47.66,1.48,1.47v.03ZM17.72,16.95c-.05-.11-.1-.22-.15-.33-.05-.11-.1-.22-.15-.33l-2.74-6.07c1.91-.85,3.17-2.76,3.17-4.87,0-2.26-1.44-4.28-3.56-5.03C13.73.11,13.13,0,12.52,0h-5.9s-2.74,2.5-2.74,2.5V0h0S0,0,0,0l.03,17.49h3.85v-6.82h6.79l3.07,6.82h4.26l-.17-.33c-.04-.08-.08-.15-.11-.22\"/>\n  <path d=\"M82.63,8.47l-.14-.05-11.25-3.01c-.31-.12-.52-.41-.52-.75,0-.44.36-.8.8-.8h13.18V0h-11.15s-2.82,2.52-2.82,2.52V.08s0,0-.01,0v-.08h-3.83v4.39c0,.09,0,.18,0,.27,0,1.97,1.24,3.73,3.1,4.38l.13.05,11.25,3.01c.31.12.52.41.52.75,0,.44-.36.79-.8.79h-13.18v3.86h13.18c2.57,0,4.65-2.08,4.65-4.65,0-1.97-1.24-3.73-3.1-4.38\"/>\n  <polygon points=\"99.43 2.53 99.43 0 99.42 0 99.42 0 95.59 0 95.59 0 88.06 0 88.06 3.86 95.56 3.86 95.56 17.5 99.41 17.5 99.41 3.86 106.92 3.86 106.92 0 102.16 0 99.43 2.53\"/>\n  <path d=\"M26.99,0h-.04s-2.74,2.52-2.74,2.52V0h-3.89l.02,10.84c0,3.66,2.99,6.65,6.65,6.65h11.18v-3.86h-11.18c-1.53,0-2.79-1.26-2.79-2.79v-.17h10.57v-3.85h-7.73s-2.83,2.52-2.83,2.52v-2.78s-.01-.04-.01-.06c.08-1.47,1.3-2.65,2.79-2.65h11.18V0h-11.18Z\"/>\n  <path d=\"M49.72,7.56v3.85h4.78v1.99c0,.13-.11.24-.25.24h-7.07c-.39,0-.76-.08-1.09-.22-.16-.07-.32-.15-.46-.25-.15-.11-.3-.22-.42-.34-.52-.51-.84-1.21-.84-1.98v-4.2c0-.14.01-.28.03-.41.01-.09.03-.18.06-.26.03-.09.06-.19.09-.27.02-.08.05-.15.09-.22.03-.09.08-.17.13-.24.09-.14.19-.29.31-.42.04-.07.11-.13.18-.19.14-.13.3-.25.46-.36.06-.03.12-.08.18-.1.08-.04.17-.09.24-.11.09-.03.18-.07.27-.1.08-.02.15-.04.23-.06.18-.03.35-.06.54-.06h10.13V0h-10.16c-.98,0-1.92.22-2.76.62-2.24,1.03-3.81,3.29-3.86,5.89-.01.04-.01.09-.01.13v4.2c0,1.84.75,3.51,1.97,4.69.15.15.31.3.47.43.48.42,1.03.75,1.63,1,.8.34,1.68.53,2.59.53h7.51c2.02,0,3.66-1.64,3.66-3.66v-6.28h-8.63Z\"/>\n</svg>",
+  "mainMenu": {
+   "buttons": [
+    {
+     "color": "red",
+     "link": {
+      "page": {
+       "slug": {
+        "current": "contact"
+       }
+      },
+      "type": "page"
+     },
+     "openInNewTab": false,
+     "text": "Contact"
+    },
+    {
+     "color": "gray",
+     "link": {
+      "type": "url",
+      "url": "https://pro.registix.com"
+     },
+     "openInNewTab": true,
+     "text": "Buy Inventory"
+    }
+   ],
+   "items": [
+    {
+     "link": {
+      "page": {
+       "slug": {
+        "current": "vendors"
+       }
+      },
+      "type": "page"
+     },
+     "text": "Vendors"
+    },
+    {
+     "link": {
+      "page": {
+       "slug": {
+        "current": "buyers"
+       }
+      },
+      "type": "page"
+     },
+     "text": "Buyers"
+    },
+    {
+     "link": {
+      "page": {
+       "slug": {
+        "current": "partnerships"
+       }
+      },
+      "type": "page"
+     },
+     "text": "Partnerships"
+    },
+    {
+     "link": {
+      "page": {
+       "slug": {
+        "current": "about"
+       }
+      },
+      "type": "page"
+     },
+     "text": "Company"
+    }
+   ],
+   "title": "Main"
+  },
+  "maxWidth": "2060px",
+  "organizationAddress": {
+   "addressCountry": "United States",
+   "addressLocality": "Cornelius",
+   "addressRegion": "North Carolina",
+   "postalCode": "28031",
+   "streetAddress": "10402 Bailey Rd #501"
+  },
+  "organizationEmail": "rl@registix.com",
+  "organizationFoundingDate": "2018-07-01",
+  "organizationLegalName": "Registix LLC",
+  "organizationPhone": "+1-919-710-8697",
+  "organizationSameAs": [
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/company/registix"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/registix/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/RegistixRLP/"
+   }
+  ],
+  "preloaderFirstStageMs": 7000,
+  "preloaderSecondStageMs": 2000,
+  "preloaderVideoUrl": "https://pub-4bc22891ad9445e6b0841e0635a8e1d4.r2.dev/preloader-v8.mp4",
+  "seoDescription": "Registix is the nation's largest liquidator of major appliances and home improvement, and the only liquidator with a vertically integrated freight brokerage delivering 48-hour SLAs at scale. A relationship-driven resale model that protects pricing and drives consistent recovery.",
+  "seoTitle": "Registix, The Nation's Largest Liquidator of Home Improvement and Appliances",
+  "thirdPartyScripts": [
+   {
+    "enabled": false,
+    "label": "Iubenda Privacy Widget",
+    "placement": "head",
+    "scriptUrl": "https://embeds.iubenda.com/widgets/e6a088f1-e0ed-4549-a07b-8e66872a0ef9.js"
+   },
+   {
+    "enabled": true,
+    "label": "Hide Cookie Banner",
+    "placement": "head",
+    "scriptUrl": "https://storage.googleapis.com/registix-public-assets/scripts/iubenda-fix.js"
+   },
+   {
+    "enabled": true,
+    "label": "Registix Schema.org JSON-LD (Organization, WebSite, LocalBusiness, FAQPage, Breadcrumbs)",
+    "placement": "head",
+    "scriptUrl": "https://storage.googleapis.com/registix-public-assets/scripts/registix-schema.js"
+   },
+   {
+    "enabled": true,
+    "label": "Registix Knowledge Schema JSON-LD",
+    "placement": "head",
+    "scriptUrl": "https://storage.googleapis.com/registix-public-assets/scripts/registix-knowledge-schemas.js"
+   }
+  ],
+  "title": "Registix"
+ },
+ "announcementBar": {
+  "_id": "announcementBar",
+  "_updatedAt": "2026-07-27T16:28:19Z",
+  "active": false,
+  "dismissible": true,
+  "expiresAt": "2026-07-28T15:24:00.000Z",
+  "link": {
+   "page": {
+    "slug": {
+     "current": "contact"
+    }
+   },
+   "type": "page"
+  },
+  "linkLabel": "Visit today",
+  "message": "Sale on today only"
+ }
+}

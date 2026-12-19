@@ -1,0 +1,16 @@
+/* Vue scope data-v-92363c88 */
+.mini-video-dock[data-v-92363c88]{bottom:calc(var(--unit-grid)*1);position:absolute;right:calc(var(--unit-grid)*1);width:min(36vw,100rem);z-index:5}
+.mini-video-dock__preview[data-v-92363c88]{aspect-ratio:16/9;background:#000;overflow:hidden;position:relative;width:100%}
+.mini-video-dock__preview--clickable[data-v-92363c88]{cursor:pointer}
+.mini-video-dock__video-wrapper[data-v-92363c88]{inset:0;overflow:hidden;position:absolute}
+.mini-video-dock__cover[data-v-92363c88],.mini-video-dock__preview-video[data-v-92363c88],.mini-video-dock__video-wrapper iframe[data-v-92363c88]{height:100%;inset:0;position:absolute;width:100%}
+.mini-video-dock__cover[data-v-92363c88]{-o-object-fit:cover;object-fit:cover}
+.mini-video-dock__video-wrapper[data-v-92363c88]{transition:transform .3s ease}
+.mini-video-dock__video-wrapper iframe[data-v-92363c88]{border:0;pointer-events:none}
+.mini-video-dock__preview-video[data-v-92363c88]{-o-object-fit:cover;object-fit:cover;pointer-events:none}
+.mini-video-dock__fade-overlay[data-v-92363c88]{background:#000;inset:0;opacity:.2;pointer-events:none;position:absolute;z-index:1}
+.mini-video-dock__preview:hover .mini-video-dock__video-wrapper[data-v-92363c88]{transform:scale(1.1)}
+.mini-video-dock__play-button[data-v-92363c88]{align-items:center;aspect-ratio:1/1;background:var(--red);bottom:.9rem;display:flex;justify-content:center;left:.9rem;min-width:2.2rem;pointer-events:none;position:absolute;width:15%;z-index:2}
+.mini-video-dock__play-icon[data-v-92363c88]{aspect-ratio:1/1;background:#fff;clip-path:polygon(0 0,0 100%,86.6% 50%);transform:translate(9%);width:41%}
+.mini-video-dock__meta[data-v-92363c88]{color:var(--white);display:flex;padding:20px 0;z-index:2}
+@media(max-width:1000px){.mini-video-dock[data-v-92363c88]{bottom:1rem;right:1rem;width:min(21rem,calc(100vw - 2rem))}}

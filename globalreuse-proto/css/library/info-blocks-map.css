@@ -1,0 +1,14 @@
+/* Vue scope data-v-4769a51e */
+.info-blocks-map[data-v-4769a51e]{min-height:360px}
+.info-blocks-map[data-v-4769a51e],.info-blocks-map__content[data-v-4769a51e]{display:grid;gap:60px;grid-template-columns:1fr}
+.info-blocks-map__content[data-v-4769a51e]{grid-template-rows:1fr auto;white-space:break-spaces}
+.info-blocks-map__content-col[data-v-4769a51e],.info-blocks-map__richtext .sanity-blocks[data-v-4769a51e]{display:flex;flex-direction:column;gap:calc(var(--unit-grid)*.35);grid-column:1}
+.info-blocks-map__title[data-v-4769a51e]{margin:0}
+.info-blocks-map__richtext[data-v-4769a51e] p{margin:0 0 .5em}
+.info-blocks-map__richtext[data-v-4769a51e] p:last-child{margin-bottom:0}
+.contacts .contact[data-v-4769a51e]:before{background:var(--light-grey)}
+.info-blocks-map__map-wrap[data-v-4769a51e]{aspect-ratio:5/4;min-height:280px}
+.info-blocks-map__map[data-v-4769a51e]{border:0;height:100%;width:100%}
+@media(min-width:1400px){.info-blocks-map[data-v-4769a51e]{gap:calc(var(--unit-grid)*1);grid-template-columns:minmax(400px,480px) 1fr}.info-blocks-map__map-wrap[data-v-4769a51e]{height:100%;overflow:hidden;width:100%}}
+@media(min-width:1000px)and (max-width:1399px){.info-blocks-map__content[data-v-4769a51e]{gap:60px;grid-template-columns:1fr 1fr}}
+@media(max-width:699px){.info-blocks-map__map-wrap[data-v-4769a51e]{width:calc(100vw - var(--wrapper-padding)*2)}.info-blocks-map__map[data-v-4769a51e]{border-radius:0}}

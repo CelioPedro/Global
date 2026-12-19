@@ -1,0 +1,22 @@
+/* Vue scope data-v-03d44388 */
+.footer__wrap[data-v-03d44388]{background:var(--black);margin-top:calc(var(--bevel)*-1);padding-top:var(--bevel);position:relative}
+.footer-logo-scroll-spacer[data-v-03d44388]{bottom:0;height:20vw;left:0;pointer-events:none;position:absolute;right:0}
+.footer-icon-svg svg[data-v-03d44388]{display:block;height:auto}
+.footer-icon-svg svg[data-v-03d44388]>*{fill:currentColor}
+.footer-brand[data-v-03d44388]{position:relative}
+.footer-full-logo[data-v-03d44388]{align-items:start;display:grid;grid-template-columns:.5fr .2fr 4fr;max-width:400px}
+.footer-full-logo .logo[data-v-03d44388],.footer-full-logo .logo svg[data-v-03d44388],.footer-full-logo svg[data-v-03d44388]{height:auto;max-width:100%;width:100%}
+.footer[data-v-03d44388]{display:flex;flex-direction:column;padding:clamp(40px,var(--wrapper-padding),80px);position:relative}
+.footer-icon-svg svg[data-v-03d44388]{padding-top:calc(var(--unit-grid)*.5);width:calc(var(--unit-grid)*5)}
+.footer__dark[data-v-03d44388]{background:#000;inset:0;pointer-events:none;position:absolute;z-index:0}
+.footer-matrix[data-v-03d44388]{z-index:2}
+.footer-content[data-v-03d44388]{display:flex;flex:1;flex-direction:column;gap:clamp(80px,calc(var(--unit-grid)*2.5),220px);height:100%;pointer-events:none;position:relative;z-index:3}
+@media(max-width:1000px){.footer-content[data-v-03d44388]{gap:clamp(80px,calc(var(--unit-grid)*1.5),80px)}}
+.footer-copyright-wrapper[data-v-03d44388]{display:grid;grid-template-columns:1fr 1fr}
+.flex-1[data-v-03d44388]{flex:1}
+.footer-content a[data-v-03d44388],.footer-content button[data-v-03d44388]{pointer-events:auto}
+.footer-menus[data-v-03d44388]{padding-top:clamp(45px,calc(var(--unit-grid)*1),80px)}
+.footer-menu-content-link[data-v-03d44388]{color:inherit;display:block;text-decoration:none}
+.footer-brand[data-v-03d44388],.footer-logo[data-v-03d44388],.footer-logo .logo-svg[data-v-03d44388],.footer-logo.logo-svg svg[data-v-03d44388]{width:100%}
+.meta-information[data-v-03d44388]{line-height:1.4}
+@media(max-width:999px){.footer__dark[data-v-03d44388]{opacity:0}.meta-information[data-v-03d44388]{align-items:end;display:flex;display:none;grid-area:col2}}

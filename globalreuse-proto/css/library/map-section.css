@@ -1,0 +1,13 @@
+/* Vue scope data-v-accb51cc */
+.map-section[data-v-accb51cc]{--map-padding-top:calc(var(--unit-grid)*1);--map-padding-bottom:calc(var(--unit-grid)*1);--map-padding-top-mobile:var(--map-padding-top);--map-padding-bottom-mobile:var(--map-padding-bottom);background:var(--white);overflow:hidden;padding-bottom:var(--map-padding-bottom);padding-top:var(--map-padding-top);position:relative}
+.map-section__box[data-v-accb51cc]{background:var(--background-color)}
+.map-section--floating[data-v-accb51cc]{min-height:unset}
+.map-section--floating .map-section__map-wrap[data-v-accb51cc]{aspect-ratio:16/10;min-height:280px;position:relative}
+.map-section .map-section__map-wrap[data-v-accb51cc]{aspect-ratio:16/10;min-height:280px}
+.map-section .map-section__box[data-v-accb51cc]{max-width:none}
+.map-section__columns[data-v-accb51cc]{display:flex;flex-direction:column;gap:calc(var(--unit-grid)*.75)}
+@media(max-width:999px){.map-section[data-v-accb51cc]{padding-bottom:var(--map-padding-bottom-mobile);padding-top:var(--map-padding-top-mobile)}.map-section__inner[data-v-accb51cc]{display:grid;gap:0}.map-section .wrapper[data-v-accb51cc],.map-section__inner[data-v-accb51cc]{padding-left:0;padding-right:0}}
+@media(min-width:1000px){.map-section--floating[data-v-accb51cc]{align-items:center;align-items:start;display:flex;flex-direction:column;justify-content:center}.map-section__inner[data-v-accb51cc]{align-items:center;display:flex;height:calc(var(--unit-grid)*13);margin:0 auto;max-width:2300px;overflow:hidden;padding:0;width:100%}.map-section__col--content[data-v-accb51cc]{display:flex;flex-direction:column;gap:calc(var(--unit-grid)*.35)}.map-section--floating .map-section__map-wrap[data-v-accb51cc]{bottom:0;left:50%;min-width:calc(100% + 33.33333vw);position:absolute;top:0;transform:translate(calc(-50% + 16.66667vw));width:calc(100% + 33.33333vw)}.map-section--floating .map-section__box[data-v-accb51cc]{padding:calc(var(--unit-grid)*1);position:relative;width:calc(var(--unit-grid)*8);z-index:1}}
+.map-section__inner[data-v-accb51cc]{position:relative;z-index:1}
+.map-section__map[data-v-accb51cc]{border:0;height:100%;width:100%}
+.map-section__contacts[data-v-accb51cc]{display:flex;flex-direction:column;gap:var(--unit)}

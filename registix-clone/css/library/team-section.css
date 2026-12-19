@@ -1,0 +1,24 @@
+/* Vue scope data-v-ab5a946e */
+.team-section[data-v-ab5a946e]{background:var(--white);overflow:hidden;--carousel-gap:clamp(20px,calc(var(--unit-grid)*.5),40px)}
+.team-section__header[data-v-ab5a946e]{display:grid;gap:15px}
+@media(min-width:1000px){.team-section__header[data-v-ab5a946e]{gap:0;grid-template-columns:3fr 2fr}}
+.team-section__title[data-v-ab5a946e],.team-section__description[data-v-ab5a946e] p{margin:0 0 .5em}
+.team-section__description[data-v-ab5a946e] p:last-child{margin-bottom:0}
+.team-section__carousel[data-v-ab5a946e]{overflow:visible;position:relative}
+.team-section__carousel.is-draggable[data-v-ab5a946e]{cursor:grab}
+.team-section__carousel.is-dragging[data-v-ab5a946e]{cursor:grabbing}
+.team-section__track[data-v-ab5a946e]{cursor:inherit;display:block;-webkit-user-select:none;-moz-user-select:none;user-select:none;width:100%}
+.team-section__track[data-v-ab5a946e]:not(.flickity-enabled){display:flex;gap:var(--carousel-gap);overflow:hidden;padding-bottom:calc(var(--unit-grid)*.5)}
+@media(min-width:700px){.team-section__track[data-v-ab5a946e]:not(.flickity-enabled){display:grid;gap:calc(var(--carousel-gap)*2) var(--carousel-gap);grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;padding-bottom:0}}
+@media(min-width:1000px){.team-section__track[data-v-ab5a946e]:not(.flickity-enabled){grid-template-columns:repeat(3,minmax(0,1fr))}.team-section__description[data-v-ab5a946e]{padding-left:var(--carousel-gap)}}
+.team-section__track[data-v-ab5a946e] .flickity-viewport{overflow:visible;width:100%}
+.team-section__track[data-v-ab5a946e] .flickity-slider{margin-right:calc(var(--carousel-gap)*-1);position:relative;width:calc(100% + var(--carousel-gap))!important}
+.team-section__card[data-v-ab5a946e]{max-width:300px;min-width:0;padding-right:var(--carousel-gap);width:92%}
+@media(min-width:700px){.team-section__track:not(.flickity-enabled) .team-section__card[data-v-ab5a946e]{max-width:none;padding-right:0;width:auto}}
+.team-section__card-inner[data-v-ab5a946e]{color:inherit;display:block;text-decoration:none}
+.team-section__card-image-wrap[data-v-ab5a946e]{aspect-ratio:3/4;background:var(--border-color);overflow:hidden;position:relative}
+.team-section__card-image[data-v-ab5a946e]{display:block;height:100%;-o-object-fit:cover;object-fit:cover;width:100%}
+.team-section__card-linkedin[data-v-ab5a946e]{align-items:center;bottom:clamp(20px,calc(var(--unit-grid)*.35),40px);color:inherit;display:flex;height:clamp(20px,calc(var(--unit-grid)*.35),40px);justify-content:center;left:clamp(20px,calc(var(--unit-grid)*.35),40px);position:absolute;text-decoration:none;width:clamp(20px,calc(var(--unit-grid)*.35),40px)}
+.team-section__linkedin-icon[data-v-ab5a946e]{filter:brightness(0) invert(1);height:100%;-o-object-fit:contain;object-fit:contain;width:100%}
+.team-section__card-info[data-v-ab5a946e]{display:grid;gap:10px;padding-top:calc(var(--unit-grid)*.35)}
+.team-section__card-name[data-v-ab5a946e],.team-section__card-role[data-v-ab5a946e]{margin:0}

@@ -1,0 +1,19 @@
+/* Vue scope data-v-000b17d2 */
+.btn-animate-chars[data-v-000b17d2]{align-items:center;border-radius:var(--button-border-radius);color:var(--button-text-color);cursor:pointer;display:inline-flex;flex-grow:1;font-size:var(--button-text-size);gap:2em;justify-content:center;line-height:1;padding:.7em 1.1em;position:relative;text-decoration:none}
+.btn-animate-chars.btn-animate-chars--icon[data-v-000b17d2]{padding-right:1em}
+.btn-animate-chars__text[data-v-000b17d2]{line-height:1.3;position:relative;white-space:nowrap;z-index:1}
+.btn-animate-chars__icon[data-v-000b17d2]{align-items:center;display:inline-flex;flex-shrink:0;position:relative;z-index:1}
+.btn-animate-chars--icon[data-v-000b17d2]{--btn-icon-hover:0;transition:--btn-icon-hover .8s cubic-bezier(.625,.05,0,1)}
+.btn-animate-chars--icon[data-v-000b17d2]:hover{--btn-icon-hover:1}
+.btn-animate-chars[data-v-000b17d2] [data-button-animate-chars]{display:inline-block;overflow:hidden;position:relative}
+.btn-animate-chars[data-v-000b17d2] [data-button-animate-chars] span{display:inline-block;position:relative;text-shadow:0 1.3em currentColor;transform:translateY(0) rotate(.001deg);transition:transform .6s cubic-bezier(.625,.05,0,1)}
+.btn-animate-chars[data-v-000b17d2]:hover [data-button-animate-chars] span{transform:translateY(-1.3em) rotate(.001deg)}
+.btn-animate-chars__bg[data-v-000b17d2]{background-color:var(--button-background-color);border-radius:var(--button-border-radius);inset:0;pointer-events:none;position:absolute;transition:all .6s cubic-bezier(.625,.05,0,1)}
+.btn-animate-chars:hover .btn-animate-chars__bg[data-v-000b17d2]{background-color:var(--button-background-color-hover);inset:.125em}
+.btn-animate-chars--text[data-v-000b17d2]{background:none;padding:0}
+.btn-animate-chars--text .btn-animate-chars__bg[data-v-000b17d2]{display:none}
+.btn-animate-chars--text[data-v-000b17d2]:before{opacity:.3}
+.btn-animate-chars--text[data-v-000b17d2]:after,.btn-animate-chars--text[data-v-000b17d2]:before{background-color:currentColor;bottom:0;content:"";height:1px;left:0;position:absolute;right:0}
+.btn-animate-chars--text[data-v-000b17d2]:after{opacity:1;transform:scaleX(0);transform-origin:right;transition:transform var(--animation-default,.3s ease)}
+.btn-animate-chars--text[data-v-000b17d2]:hover:after{transform:scaleX(1);transform-origin:left}
+.btn-animate-chars.button--with-arrow[data-v-000b17d2]{padding:.4em .4em .4em 1.25em}

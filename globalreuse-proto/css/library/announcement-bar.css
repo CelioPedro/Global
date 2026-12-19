@@ -1,0 +1,9 @@
+/* Vue scope data-v-afa16820 */
+.announcement-bar[data-v-afa16820]{background:var(--red,#e10600);border-radius:var(--nav-border-radius);color:#fff;overflow:hidden;pointer-events:auto;width:100%}
+.announcement-bar__inner[data-v-afa16820]{align-items:center;display:flex;gap:.75rem;justify-content:space-between;padding:6px 6px 6px 15px;position:relative;width:100%}
+.announcement-bar__content[data-v-afa16820]{align-items:baseline;color:inherit;display:inline-flex;flex-wrap:wrap;font-size:clamp(12px,1.1vw,14px);gap:.35rem .5rem;justify-content:center;line-height:1.35;margin:0;text-align:center;text-decoration:none}
+a.announcement-bar__content:hover .announcement-bar__cta[data-v-afa16820]{text-decoration:underline}
+.announcement-bar__message[data-v-afa16820]{font-weight:500}
+.announcement-bar__cta[data-v-afa16820]{text-decoration:underline;text-underline-offset:.15em;white-space:nowrap}
+.announcement-bar__dismiss[data-v-afa16820]{align-items:center;background:transparent;border:0;border-radius:4px;color:inherit;cursor:pointer;display:inline-flex;font-size:1.25rem;height:1.75rem;justify-content:center;line-height:1;opacity:.85;padding:0;position:relative;transition:all .3s ease;width:1.75rem}
+.announcement-bar__dismiss[data-v-afa16820]:focus-visible,.announcement-bar__dismiss[data-v-afa16820]:hover{background:#0000002e;opacity:1;outline:none}
