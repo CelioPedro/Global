@@ -190,3 +190,9 @@
 .gr-monogram { width: 30px; height: 30px; }
 .gr-logo .logo-letter:has(.gr-logo__o) { width: .799em; display: inline-flex; justify-content: center; align-items: flex-end; }
 .gr-logo__o { width: .7176em; height: .7176em; margin-bottom: .016em; display: block; }
+
+/* Horizontal overflow: 100vw includes the classic (Windows) scrollbar, so full-bleed blocks were ~15px too wide
+   once the intro released the page scroll. The hero spans its full-width parent instead; clip is the safety net
+   (unlike hidden, it creates no scroll container, so sticky/pinned sections keep working). */
+.hero-split[data-v-3b2a5148] { width: 100%; margin-left: 0; }
+html, body { overflow-x: clip; }
