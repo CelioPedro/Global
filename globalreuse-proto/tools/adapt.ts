@@ -3,13 +3,14 @@
 // The template's layout, CSS and media are reused as placeholders; every text comes from CONTENT below.
 import { chromium } from "C:/Users/celio/.claude/skills/reanimate/scripts/node_modules/playwright/index.mjs";
 import { pathToFileURL } from "url";
-import { writeFileSync, existsSync } from "fs";
-import { resolve } from "path";
+import { writeFileSync, readFileSync, existsSync, readdirSync, mkdirSync } from "fs";
+import { resolve, dirname, relative, join } from "path";
 
 const WHATSAPP = "https://wa.me/5511930380140";
 
 const CONTENT = {
   title: "Global Reuse — Compra de ativos e gerenciamento de resíduos corporativos",
+  description: "Compramos máquinas, estoques parados e ativos de TI da sua empresa e damos a destinação correta, com documentação e rastreabilidade em todo o Brasil.",
   nav: {
     links: [["Serviços", "#servicos"], ["Como funciona", "#como-funciona"], ["Setores", "#setores"], ["Quem somos", "#faq"]],
     buttons: [["Avaliação gratuita", "#avaliacao"], ["WhatsApp", WHATSAPP]],
@@ -99,6 +100,25 @@ const CONTENT = {
     title: "Solicite sua avaliação",
     bullets: ["Atendimento exclusivo para empresas", "MTR e CDF quando a operação exige", "Proposta formal em até 48h úteis", "Pagamento combinado na retirada", "Cobertura em todo o território nacional"],
   },
+  // full cycle (tools/blender/cycle_world.py): [title, text, route]
+  cycle: {
+    label: "Ciclo completo",
+    title: "Da coleta à destinação final",
+    text: "Cada etapa é documentada e rastreável, para a destinação correta e lucrativa dos materiais da sua empresa.",
+    hint: "Role para percorrer o ciclo",
+    steps: [
+      ["Geração e coleta", "Coletamos resíduos industriais e equipamentos obsoletos na sua empresa.", "Coleta"],
+      ["Central de processamento", "Triagem rigorosa, teste de funcionalidade e descaracterização segura de dados e marcas.", "Triagem"],
+      ["Avaliação para reúso e recuperação", "Equipamentos em funcionamento ou recondicionáveis são testados e certificados para prolongar a vida útil.", "Rota de reúso"],
+      ["Mercado secundário", "Os ativos são revendidos: receita adicional para a sua empresa e estímulo à economia circular.", "Rota de reúso"],
+      ["Desmontagem e separação", "Desmontagem completa e separação por tipo: plásticos, metais ferrosos e não ferrosos.", "Rota de reciclagem"],
+      ["Parceiros de reciclagem certificados", "Encaminhamento seguro para parceiros que cumprem rigorosos padrões ambientais e legais.", "Rota de reciclagem"],
+      ["Produção de insumos", "Os materiais viram matéria-prima secundária de alta qualidade.", "Rota de reciclagem"],
+      ["Indústria de manufatura", "Os insumos reciclados entram na fabricação de novos produtos, e o ciclo recomeça.", "Destinação final"],
+    ],
+    end: ["Economia circular", "Menos resíduos, mais valor para o planeta."],
+    pillars: ["Segurança", "Sustentabilidade", "Valor para sua empresa", "Conformidade", "Parceria"],
+  },
   cta: { text: "Vamos dar o destino certo aos seus ativos", button: ["Falar no WhatsApp", WHATSAPP] },
   footer: {
     copy: ["©2026 Global Reuse", "Compra de ativos e gerenciamento de resíduos corporativos"],
@@ -114,8 +134,36 @@ const CONTENT = {
 
 // category slots in template order: fridge, palette, strimmers, gm-pallet, coffee, grill, couch, excavator
 const CAT_FILES = ["cat-linha-branca", "cat-estoque-parado", "cat-equipamentos", "cat-lotes-mistos", "cat-eletronicos-ti", "cat-sucata-metalica", "cat-mobiliario", "cat-maquinas-industriais", "cat-maquinas-pesadas"];
+(CONTENT as any).kfVideo = existsSync("assets/gr/video/como-funciona.mp4") ? "assets/gr/video/como-funciona.mp4" : null;
+// one turntable per "Como funciona" step (tools/blender); used when at least two exist
+const STEP_VIDEOS = ["etapa-1-palete", "etapa-2-lote-ti", "etapa-3-compressor", "etapa-4-sucata"].map((n) => `assets/gr/video/${n}.mp4`);
+(CONTENT as any).kfSteps = STEP_VIDEOS.every((f) => existsSync(f)) ? STEP_VIDEOS : [];
+(CONTENT as any).kfStepsMobile = STEP_VIDEOS.map((f) => ({ src: f.replace(".mp4", "-m.mp4"), poster: f.replace(".mp4", "-poster.jpg") }));
+if (!(CONTENT as any).kfStepsMobile.every((s: any) => existsSync(s.src) && existsSync(s.poster))) (CONTENT as any).kfStepsMobile = [];
+(CONTENT as any).cycleTimeline = existsSync("assets/gr/cycle3d/cycle.json") ? readFileSync("assets/gr/cycle3d/cycle.json", "utf8") : null;
+// brand artwork from assets/brand/final (python tools/brand/build_kit.py)
+const BRAND = "assets/brand/final";
+(CONTENT as any).brand = {
+  wordmark: readFileSync(`${BRAND}/site-wordmark.svg`, "utf8"),
+  symbol: readFileSync(`${BRAND}/site-symbol.svg`, "utf8"),
+  o: readFileSync(`${BRAND}/site-o.svg`, "utf8"),
+  head: `<link rel="icon" href="${BRAND}/web/favicon.ico" sizes="48x48"><link rel="icon" href="${BRAND}/web/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${BRAND}/web/apple-touch-icon.png"><link rel="manifest" href="${BRAND}/web/site.webmanifest"><meta name="theme-color" content="#0B0B0B">`,
+};
+(CONTENT as any).kfDock = existsSync("assets/gr/video/como-funciona-dock.mp4") ? "assets/gr/video/como-funciona-dock.mp4" : null;
+// true = "Como funciona" keeps the original template videos (dark pallet + Vimeo mini player); false = our Blender renders
+const KF_ORIGINAL_VIDEO = true;
+(CONTENT as any).kfOriginal = KF_ORIGINAL_VIDEO;
+if (KF_ORIGINAL_VIDEO) Object.assign(CONTENT as any, { kfVideo: null, kfSteps: [], kfDock: null });
 (CONTENT as any).catImgs = CAT_FILES.map((f) => (existsSync(`assets/gr/${f}.jpg`) ? f : null));
 for (const h of CONTENT.hero as any[]) h.imgOk = !!h.img && ["surface", "reveal"].every((k) => existsSync(`assets/gr/${h.img}-${k}.jpg`));
+
+// loading plan (CARREGAMENTO.md): WebP copies made by tools/optimize_assets.py, intro artwork + CSS
+const webps = ["assets/gr", "assets/img"].flatMap((d) => readdirSync(d).filter((f) => f.endsWith(".webp")).map((f) => `${d}/${f}`));
+(CONTENT as any).perf = {
+  webp: webps,
+  introSvg: readFileSync("assets/brand/final/site-intro.svg", "utf8"),
+  introCss: readFileSync("css/intro.css", "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, ""),
+};
 
 const b = await chromium.launch();
 const ctx = await b.newContext({ javaScriptEnabled: false });
@@ -153,18 +201,25 @@ const html = await p.evaluate((C) => {
 
   document.documentElement.lang = "pt-BR";
   document.title = C.title;
+  // favicon + app icons (assets/brand/final/web)
+  document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="manifest"]').forEach((n) => n.remove());
+  document.head.insertAdjacentHTML("beforeend", C.brand.head);
+  $('meta[name="description"]')?.setAttribute("content", C.description);
   $(".preloader-container")?.remove();
 
   // ── nav
   $$(".twostep-nav__desktop-links .twostep-nav__desktop-link").forEach((a, i) => { const l = C.nav.links[i]; if (!l) return a.closest("li")?.remove(); setText(a, l[0]); a.setAttribute("href", l[1]); });
   $$(".twostep-nav__li .twostep-nav__link").forEach((a, i) => { const l = C.nav.links[i]; if (!l) return a.closest("li")?.remove(); setText($(".twostep-nav__link-span", a), l[0]); a.setAttribute("href", l[1]); });
   $$(".twostep-nav__desktop-buttons a, .twostep-nav__buttons-list a").forEach((a, i, all) => { const l = C.nav.buttons[i % 2]; setText(a, l[0]); a.setAttribute("href", l[1]); });
-  const wordmark = `<svg class="gr-wordmark" viewBox="0 0 520 60" xmlns="http://www.w3.org/2000/svg"><text x="0" y="48" font-family="Fractul, sans-serif" font-weight="600" font-size="58" letter-spacing="1" fill="currentColor">GLOBAL REUSE</text></svg>`;
+  // logo: assets/brand/final (tools/brand/build_kit.py) — letters in currentColor, the cycle O in the accent colour
+  const wordmark = C.brand.wordmark;
   $$(".twostep-nav__logo .logo-svg").forEach((el) => (el.innerHTML = wordmark));
-  const mono = `<svg class="gr-monogram" viewBox="0 0 40 40" width="30" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2"/><text x="20" y="27" text-anchor="middle" font-family="Fractul, sans-serif" font-weight="600" font-size="17" fill="currentColor">GR</text></svg>`;
+  const mono = C.brand.symbol;
   $$(".twostep-nav__logo-icon > div").forEach((el) => (el.innerHTML = mono));
 
   // ── hero split
+  // the template was captured scrolled (pad 1): start flush so the hero does not jump before the JS runs
+  $(".hero-split")?.style.setProperty("--hero-split-scroll-pad", "0");
   $$(".hero-split__side").forEach((side, i) => {
     const h = C.hero[i]; if (!h) return;
     side.setAttribute("data-subtitle", h.subtitle);
@@ -188,7 +243,7 @@ const html = await p.evaluate((C) => {
     rot.replaceWith(div);
     parent.querySelectorAll(":scope > p:empty").forEach((n) => n.remove());
     const longest = C.rotating.words.split(",").map((w) => w.trim()).sort((a, b) => b.length - a.length)[0];
-    div.innerHTML = C.rotating.lines.map((l) => `<div class="rotating-line" style="display: block; text-align: center; width: 100%;">${esc(l).replace("{w}", `<span data-rotating-words="${esc(C.rotating.words)}" data-rotating-longest-word="${esc(longest)}">${esc(longest)}</span>`)}</div>`).join("");
+    div.innerHTML = C.rotating.lines.map((l) => `<div class="rotating-line" style="display: block; text-align: center; width: 100%;">${esc(l).replace("{w}", `<span data-rotating-words="${esc(C.rotating.words)}" data-rotating-longest-word="${esc(longest)}">${esc(longest)}</span>`)}</div>`).join(" "); // the space matters on phones, where the lines flow as one paragraph
   }
 
   // ── stats (new section, after the statement)
@@ -207,6 +262,11 @@ const html = await p.evaluate((C) => {
     kf.closest(".page-section")?.setAttribute("id", "como-funciona");
     const acc = $$(".keyframe-slider__accordion-item", kf);
     while (acc.length < C.process.steps.length) { const c = acc[acc.length - 1].cloneNode(true) as HTMLElement; acc[acc.length - 1].after(c); acc.push(c); }
+    acc.forEach((li, i) => {
+      const btn = $(".keyframe-slider__accordion-trigger", li), panel = $(".keyframe-slider__accordion-panel", li);
+      btn?.setAttribute("id", `keyframe-accordion-trigger-${i}`); btn?.setAttribute("aria-controls", `keyframe-accordion-panel-${i}`);
+      panel?.setAttribute("id", `keyframe-accordion-panel-${i}`); panel?.setAttribute("aria-labelledby", `keyframe-accordion-trigger-${i}`);
+    });
     acc.forEach((li, i) => { const s = C.process.steps[i]; if (!s) return li.remove(); setText($(".keyframe-slider__accordion-label", li), s[0]); setText($(".keyframe-slider__accordion-content", li), s[1]); });
     const idx = $$(".keyframe-slider__index-item", kf);
     while (idx.length < C.process.steps.length) { const c = idx[idx.length - 1].cloneNode(true) as HTMLElement; idx[idx.length - 1].after(c); idx.push(c); }
@@ -214,6 +274,43 @@ const html = await p.evaluate((C) => {
     setText($(".keyframe-slider__subtitle > span", kf), C.process.steps[0][0]);
     $$(".keyframe-slider__title-text", kf).forEach((t, i) => (i ? t.remove() : setText(t, C.process.steps[0][1])));
     setText($(".mini-video-dock__meta " + LBL, kf), C.process.dock);
+    // own turntable render (tools/blender) replaces the Registix pallet video
+    if (C.kfVideo) $$(".keyframe-slider__video", kf).forEach((v) => v.setAttribute("src", C.kfVideo));
+    // per-step videos: stack one <video> per step; keyframe-slider.js fades the active one in
+    if (C.kfSteps.length > 1) {
+      const first = $(".keyframe-slider__video", kf);
+      if (first) {
+        first.setAttribute("src", C.kfSteps[0]);
+        let prev = first;
+        C.kfSteps.slice(1).forEach((src: string) => {
+          const v = first.cloneNode(true) as HTMLElement;
+          v.setAttribute("src", src); v.style.opacity = "0";
+          prev.after(v); prev = v;
+        });
+      }
+    }
+    // keyframe-slider.js loads and plays these on desktop only, so phones do not download them
+    $$(".keyframe-slider__video", kf).forEach((v) => { v.removeAttribute("autoplay"); v.setAttribute("preload", "none"); });
+    // phones: light versions (720px) above the accordion, one per step, loaded when the step opens
+    const mob = $(".keyframe-slider__mobile", kf);
+    if (mob && C.kfStepsMobile.length && !C.kfOriginal) {
+      const stage = document.createElement("div");
+      stage.className = "gr-kf-stage"; stage.setAttribute("aria-hidden", "true");
+      stage.innerHTML = C.kfStepsMobile.map((s: any, i: number) => `<video class="gr-kf-stage__video${i ? "" : " is--active"}" src="${s.src}" poster="${s.poster}" muted loop playsinline preload="none"></video>`).join("");
+      mob.prepend(stage);
+    }
+    // mini player: Registix Vimeo preview → our close-up loop; click opens our full video
+    if (C.kfDock) {
+      const dock = $(".mini-video-dock", kf), fr = $(".mini-video-dock__video-wrapper iframe", kf);
+      if (dock) dock.setAttribute("data-video-url", C.kfVideo || C.kfDock);
+      if (fr) {
+        const v = document.createElement("video");
+        v.className = "gr-dock-video"; v.src = C.kfDock;
+        ["loop", "playsinline"].forEach((a) => v.setAttribute(a, "")); v.preload = "none"; // started by keyframe-slider.js (desktop)
+        v.muted = true; v.setAttribute("muted", "");
+        fr.replaceWith(v);
+      }
+    }
   }
 
   // ── tabs → service pillars
@@ -224,6 +321,25 @@ const html = await p.evaluate((C) => {
     const imgs = JSON.parse(tabs.getAttribute("data-images") || "[]");
     imgs.forEach((im: any, i: number) => (im.alt = C.tabs[i]?.[0] || im.alt));
     tabs.setAttribute("data-images", JSON.stringify(imgs));
+  }
+
+  // ── full cycle (new section, after the service tabs): scroll-driven trip through a rendered 3D world
+  const tabsSec = $(".tabs-section")?.closest(".page-section");
+  if (tabsSec && C.cycleTimeline) {
+    const Y = C.cycle, sec = document.createElement("div");
+    sec.className = "page-section"; sec.id = "ciclo"; sec.setAttribute("data-section-type", "grCycle");
+    const two = (n: number) => String(n).padStart(2, "0");
+    sec.innerHTML = `<section class="gr-cycle" data-cycle data-src="assets/gr/cycle3d" data-timeline="${esc(C.cycleTimeline)}"><div class="gr-cycle__pin">
+      <div class="gr-cycle__media" aria-hidden="true"><picture><source media="(max-width: 999px)" srcset="assets/gr/cycle3d/poster-m.jpg"><img class="gr-cycle__poster" src="assets/gr/cycle3d/poster-d.jpg" alt="" loading="lazy" decoding="async"></picture><canvas class="gr-cycle__canvas"></canvas></div><div class="gr-cycle__shade" aria-hidden="true"></div>
+      <div class="gr-cycle__panels">
+        <div class="gr-cycle__panel is--active"><span class="gr-cycle__tag h6"><i></i>${esc(Y.label)}</span><h2 class="gr-cycle__title gr-cycle__title--big fractul">${esc(Y.title)}</h2><p class="gr-cycle__text">${esc(Y.text)}</p><span class="gr-cycle__hint h6">${esc(Y.hint)} ↓</span></div>
+        ${Y.steps.map((s, i) => `<div class="gr-cycle__panel"><span class="gr-cycle__tag h6"><i></i>${two(i + 1)} / ${two(Y.steps.length)} · ${esc(s[2])}</span><h3 class="gr-cycle__title fractul">${esc(s[0])}</h3><p class="gr-cycle__text">${esc(s[1])}</p></div>`).join("")}
+        <div class="gr-cycle__panel"><span class="gr-cycle__tag h6"><i></i>${esc(Y.label)}</span><h3 class="gr-cycle__title gr-cycle__title--big fractul">${esc(Y.end[0])}</h3><p class="gr-cycle__text">${esc(Y.end[1])}</p><ul class="gr-cycle__pillars h6">${Y.pillars.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></div>
+      </div>
+      <ol class="gr-cycle__nav">${Y.steps.map((s, i) => `<li><button type="button" class="gr-cycle__dot h6" aria-label="Etapa ${i + 1}: ${esc(s[0])}">${two(i + 1)}</button></li>`).join("")}</ol>
+      <span class="gr-cycle__bar" aria-hidden="true"></span>
+    </div></section>`;
+    tabsSec.after(sec);
   }
 
   // ── marquee → compliance badges
@@ -345,7 +461,7 @@ const html = await p.evaluate((C) => {
       if (m[1]) links.forEach((a, k) => { const l = m[1][k]; if (!l) return a.parentElement?.remove(); setText(a, l[0]); a.setAttribute("href", l[1]); a.removeAttribute("target"); });
     });
     const logo = $(".footer-logo .logo", ft);
-    if (logo) logo.innerHTML = `<div class="gr-logo" aria-label="Global Reuse">${[...C.footer.logo].map((c) => (c === " " ? `<span class="gr-logo__gap"></span>` : `<span class="logo-letter">${c}</span>`)).join("")}</div>`;
+    if (logo) logo.innerHTML = `<div class="gr-logo" aria-label="Global Reuse">${[...C.footer.logo].map((c) => (c === " " ? `<span class="gr-logo__gap"></span>` : `<span class="logo-letter">${c === "O" && !(logo as any)._o ? ((logo as any)._o = 1, C.brand.o) : c}</span>`)).join("")}</div>`;
   }
 
   // ── floating WhatsApp
@@ -354,13 +470,85 @@ const html = await p.evaluate((C) => {
   wa.innerHTML = `<span class="gr-whatsapp__dot"></span>WhatsApp`;
   document.body.appendChild(wa);
 
+  // ── the template's story video shows the Registix wall sign: use our scrap-bin render
+  const story = C.kfStepsMobile[3];
+  if (story) $$(".stories-section__video").forEach((v) => { v.setAttribute("src", story.src); v.setAttribute("poster", story.poster); v.setAttribute("muted", ""); });
+
+  // ── loading plan (CARREGAMENTO.md) ──────────────────────────────────────────────────────────────────────
+  const hasWebp = new Set(C.perf.webp);
+  const toWebp = (u: string) => { const w = u.replace(/\.jpe?g$/i, ".webp"); return hasWebp.has(w) ? w : u; };
+  const bgUrl = (el: HTMLElement) => el.style.backgroundImage.match(/url\("?([^")]+)"?\)/)?.[1];
+  // photos: WebP where there is one; everything below the hero loads on demand
+  $$("img").forEach((img) => {
+    const s = img.getAttribute("src"); if (s) img.setAttribute("src", toWebp(s));
+    if (!img.closest(".hero-split")) { img.setAttribute("loading", "lazy"); img.setAttribute("decoding", "async"); }
+  });
+  $$("[data-images]").forEach((el) => {
+    const arr = JSON.parse(el.getAttribute("data-images") || "[]");
+    arr.forEach((i: any) => (i.src = toWebp(i.src)));
+    el.setAttribute("data-images", JSON.stringify(arr));
+  });
+  $$(".hero-split__xray-surface, .hero-split__xray-reveal").forEach((el) => { const u = bgUrl(el); if (u) el.style.backgroundImage = `url("${toWebp(u)}")`; });
+  // the hero's surface images are the largest paint: let the browser fetch them first, with the title fonts
+  const meta = document.querySelector('meta[name="viewport"]') || document.querySelector("meta[charset]");
+  const pre = [
+    ...$$(".hero-split__xray-surface").map((el) => bgUrl(el)).filter(Boolean).map((u) => `<link rel="preload" as="image" href="${u}" fetchpriority="high">`),
+    `<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Fractul-SemiBold.woff2" crossorigin>`,
+    `<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ABCMonumentGrotesk-Regular.woff2" crossorigin>`,
+  ].join("");
+  // intro: inline CSS + a tiny script that decides before the first paint whether it shows (every load; ?intro=0 skips it)
+  const introHead = `<style id="gr-intro-css">${C.perf.introCss}</style>` +
+    `<script>document.documentElement.classList.add(/[?&]intro=0/.test(location.search)?"gr-intro-seen":"gr-intro-on");` +
+    `setTimeout(function(){if(!document.body.classList.contains("preloader-complete")){var i=document.querySelector(".gr-intro");i&&i.remove();document.documentElement.classList.remove("gr-intro-on")}},9000)</script>` +
+    `<noscript><style>.gr-intro{display:none}html.gr-intro-on{overflow:auto}</style></noscript>`;
+  meta ? meta.insertAdjacentHTML("afterend", introHead + pre) : document.head.insertAdjacentHTML("afterbegin", introHead + pre);
+  document.body.insertAdjacentHTML("afterbegin", `<div class="gr-intro" aria-hidden="true">${C.perf.introSvg}<span class="gr-intro__status">Carregando</span><span class="gr-intro__bar"></span></div>`);
+  // home links: relative, so they work under a sub-path (GitHub Pages /Global/globalreuse-proto/)
+  $$('a[href="/"]').forEach((a) => a.setAttribute("href", "./"));
+  // videos: no autoplay downloads; js/components/lazy-media.js plays them while they are on screen
+  $$(".stories-section__video, .keyframe-slider__video, .gr-dock-video").forEach((v) => {
+    v.removeAttribute("autoplay"); v.setAttribute("preload", "none"); v.setAttribute("data-gr-lazy-video", ""); v.setAttribute("muted", "");
+  });
+  // Vimeo embeds (CTA background, "Como funciona" mini player): created about one screen before they show
+  $$('iframe[src*="vimeo.com"]').forEach((f) => { f.setAttribute("data-gr-lazy-src", f.getAttribute("src")!); f.removeAttribute("src"); });
+  // the captured template marks the page as already loaded: the intro decides that now
+  document.body.classList.remove("preloader-complete", "preloader-ready");
+  // template leftovers: hidden tracking frames and HubSpot anchors
+  $$('iframe[owner="archetype"], iframe[height="1"][width="1"], #hs-web-interactives-top-anchor, #hs-web-interactives-bottom-anchor').forEach((x) => x.remove());
+
+  // ── leftovers only screen readers (or a broken image) would show: template names, links and English labels
+  $$(".stories-section__card-hit").forEach((x) => { x.setAttribute("href", "#"); x.removeAttribute("target"); x.setAttribute("aria-label", "Ver conteúdo"); });
+  $$("[data-testimonial-item] img, .testimonial-lines__large-img").forEach((x) => x.setAttribute("alt", ""));
+  $$('iframe[title="GPP Locator"], iframe[name="__gppLocator"]').forEach((x) => x.remove());
+  const ARIA: Record<string, string> = { "Next model": "Próxima categoria", "Previous model": "Categoria anterior", "Next slide": "Próximo", "Previous slide": "Anterior", "Product categories accordion": "Categorias de produtos", "Toggle menu": "Abrir ou fechar menu", "next testimonial": "Próximo depoimento", "previous testimonial": "Depoimento anterior" };
+  $$("[aria-label]").forEach((x) => { const v = ARIA[x.getAttribute("aria-label")!]; if (v) x.setAttribute("aria-label", v); });
+
   // ── prototype stylesheet
+  // three.js for the cycle section (ES modules, loaded on demand)
+  const im = document.createElement("script"); im.type = "importmap";
+  im.textContent = JSON.stringify({ imports: { three: "./js/vendor/three/build/three.module.js", "three/addons/": "./js/vendor/three/examples/jsm/" } });
+  document.querySelector('script[type="module"]')?.before(im);
+
   const link = document.createElement("link"); link.rel = "stylesheet"; link.href = "css/proto.css";
   document.head.appendChild(link);
 
   return "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
 }, CONTENT);
 
-writeFileSync("index.html", html);
-console.log("index.html", html.length, "bytes");
+// ── bundles: one stylesheet (url() paths rewritten) and one JS entry (code-split: three.js stays on demand)
+const links = [...html.matchAll(/<link rel="stylesheet" href="([^"]+)">/g)];
+let css = "";
+for (const [, href] of links) {
+  const dir = dirname(href);
+  css += readFileSync(href, "utf8").replace(/url\((['"]?)(?!data:|https?:|#)([^'")]+)\1\)/g, (_m, q, u) => `url(${q}${relative("css", join(dir, u)).replace(/\\/g, "/")}${q})`) + "\n";
+}
+writeFileSync("css/bundle.css", css);
+let out = html;
+links.forEach(([tag], i) => (out = out.replace(tag, i === 0 ? '<link rel="stylesheet" href="css/bundle.css">' : "")));
+mkdirSync("js/dist", { recursive: true });
+const built = await Bun.build({ entrypoints: ["js/main.js"], outdir: "js/dist", splitting: true, format: "esm", minify: true, external: ["three", "three/addons/*"] });
+if (!built.success) throw new AggregateError(built.logs, "js bundle failed");
+out = out.replace('src="js/main.js"', 'src="js/dist/main.js"');
+writeFileSync("index.html", out);
+console.log("index.html", out.length, "bytes ·", links.length, "stylesheets → css/bundle.css", (css.length / 1024).toFixed(0), "KB ·", built.outputs.length, "js files");
 await b.close();

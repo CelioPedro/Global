@@ -6,7 +6,7 @@
 //   "button + description".
 // • The spec list ("REFRIGERATORS / WASHING MACHINES…") decodes from random A–Z0–9 glyphs
 //   in 450ms (30ms ticks).
-import { gsap, isDesktop, reducedMotion, $, $$ } from "../core/env.js";
+import { gsap, reducedMotion, $, $$ } from "../core/env.js";
 import { decodeScramble } from "../core/scramble.js";
 
 const SWITCH_MS = 600;     // Xm
@@ -88,6 +88,7 @@ export function initProductCategories() {
   const io = new IntersectionObserver((e) => e[0]?.isIntersecting && videos.forEach((v) => v?.play().catch(() => {})), { threshold: 0.25 });
   io.observe($(".product-categories__video-area", section) || section);
 
-  if (isDesktop()) layoutRows(current, false);
+  layoutRows(current, false);
+  document.fonts?.ready.then(() => !switching && layoutRows(current, false));
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => layoutRows(current, false), 200); });
 }

@@ -16,7 +16,11 @@ export function initVideoDock() {
 function open(src) {
   const overlay = document.createElement("div");
   overlay.className = "clone-video-modal";
-  overlay.innerHTML = `<div class="clone-video-modal__frame"><iframe src="${src}" allow="autoplay; fullscreen" allowfullscreen></iframe></div><button class="clone-video-modal__close" aria-label="Close video">×</button>`;
+  // local mp4 (own renders) plays in a <video>; anything else is an embed URL (Vimeo)
+  const media = /\.mp4(\?|$)/.test(src)
+    ? `<video src="${src}" autoplay loop muted playsinline controls style="width:100%;height:100%;object-fit:contain;background:#000"></video>`
+    : `<iframe src="${src}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+  overlay.innerHTML = `<div class="clone-video-modal__frame">${media}</div><button class="clone-video-modal__close" aria-label="Fechar vídeo">×</button>`;
   document.body.appendChild(overlay);
   lockScroll(true);
   gsap.fromTo(overlay, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" });

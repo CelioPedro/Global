@@ -1,1 +1,5 @@
 .reanimate/
+globalreuse-proto/render/
+globalreuse-proto/assets-src/
+globalreuse-proto/tools/node_modules/
+__pycache__/

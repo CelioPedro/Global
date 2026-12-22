@@ -8,6 +8,8 @@ import { initNav } from "./components/nav.js";
 import { initHeroSplit } from "./components/hero-split.js";
 import { initRotatingText } from "./components/rotating-text.js";
 import { initKeyframeSlider } from "./components/keyframe-slider.js";
+import { initCycle } from "./components/cycle.js";
+import { initLazyMedia } from "./components/lazy-media.js";
 import { initVideoDock } from "./components/video-dock.js";
 import { initTabs } from "./components/tabs.js";
 import { initLogoMarquee } from "./components/logo-marquee.js";
@@ -26,6 +28,7 @@ safe("preloader", initPreloader);
 safe("nav", initNav);
 safe("hero", initHeroSplit);
 safe("matrix", initMatrixGrids);
+safe("lazy media", initLazyMedia);
 
 afterPreloader(() => {
   safe("scramble labels", initScrambleLabels);
@@ -33,6 +36,7 @@ afterPreloader(() => {
   safe("keyframe slider", initKeyframeSlider);
   safe("video dock", initVideoDock);
   safe("tabs", initTabs);
+  safe("cycle", initCycle);
   safe("logo marquee", initLogoMarquee);
   safe("testimonials", initTestimonials);
   safe("product categories", initProductCategories);

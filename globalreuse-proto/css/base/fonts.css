@@ -1,8 +1,8 @@
-@font-face{font-display:swap;font-family:FK Grotesk Mono;font-style:normal;font-weight:400;src:url(../../assets/fonts/FKGroteskMonoTrial-Regular.otf) format("opentype")}
+@font-face{font-display:swap;font-family:FK Grotesk Mono;font-style:normal;font-weight:400;src:url(../../assets/fonts/FKGroteskMonoTrial-Regular.woff2) format("woff2")}
 @font-face{font-display:swap;font-family:Rengat;font-style:normal;font-weight:400;src:url(../../assets/fonts/rengat-mono.ttf) format("truetype")}
 @font-face{font-display:swap;font-family:Quentin;font-style:normal;font-weight:400;src:url(../../assets/fonts/Quentin.otf) format("opentype")}
 @font-face{font-display:swap;font-family:Stark Sans;font-style:normal;font-weight:400;src:url(../../assets/fonts/StarkSans-Medium.otf) format("opentype")}
-@font-face{font-display:swap;font-family:Monument Grotesk;font-style:normal;font-weight:400;src:url(../../assets/fonts/ABCMonumentGrotesk-Regular.otf) format("opentype")}
-@font-face{font-display:swap;font-family:Monument Grotesk;font-style:normal;font-weight:600;src:url(../../assets/fonts/ABCMonumentGrotesk-Medium.otf) format("opentype")}
-@font-face{font-display:swap;font-family:Fractul;font-style:normal;font-weight:400;src:url(../../assets/fonts/Fractul-Regular.ttf) format("truetype")}
-@font-face{font-display:swap;font-family:Fractul;font-style:normal;font-weight:600;src:url(../../assets/fonts/Fractul-SemiBold.ttf) format("truetype")}
+@font-face{font-display:swap;font-family:Monument Grotesk;font-style:normal;font-weight:400;src:url(../../assets/fonts/ABCMonumentGrotesk-Regular.woff2) format("woff2")}
+@font-face{font-display:swap;font-family:Monument Grotesk;font-style:normal;font-weight:600;src:url(../../assets/fonts/ABCMonumentGrotesk-Medium.woff2) format("woff2")}
+@font-face{font-display:swap;font-family:Fractul;font-style:normal;font-weight:400;src:url(../../assets/fonts/Fractul-Regular.woff2) format("woff2")}
+@font-face{font-display:swap;font-family:Fractul;font-style:normal;font-weight:600;src:url(../../assets/fonts/Fractul-SemiBold.woff2) format("woff2")}

@@ -6,8 +6,8 @@
 //     opacity .5→1 (0.3s power2.out); title cross-fades (.35s opacity, Vue out-in);
 //     subtitle re-scrambles.
 // The 3D video loops on autoplay (keyframeSliderVideoAutoplayLoop = true on this page).
-// Mobile (<1000px): accordion instead.
-import { gsap, ScrollTrigger, $, $$ } from "../core/env.js";
+// Mobile (<1000px): accordion instead, with a video stage on top that follows the open step.
+import { gsap, ScrollTrigger, reducedMotion, $, $$ } from "../core/env.js";
 import { typeScramble } from "../core/scramble.js";
 
 const PIN_DIVISOR = 2; // ty
@@ -27,8 +27,11 @@ export function initKeyframeSlider() {
   const items = $$(".keyframe-slider__index-item", wrap);
   const subtitle = $(".keyframe-slider__subtitle > span", wrap);
   const titleBox = $(".keyframe-slider__title-text-container", wrap);
-  const video = $(".keyframe-slider__video", wrap);
-  video && (video.muted = true, video.play().catch(() => {}));
+  // one video, or one per step (stacked; the active step's video fades in)
+  const videos = $$(".keyframe-slider__video", wrap);
+  // the desktop videos (and the mini player's loop) carry data-gr-lazy-video: lazy-media.js plays them only
+  // while they are on screen, so phones (where this part is hidden) never download them
+  videos.forEach((v) => (v.muted = true));
 
   let active = -1;
   function setActive(i) {
@@ -39,6 +42,9 @@ export function initKeyframeSlider() {
       gsap.to($(".keyframe-slider__index-num", it), { opacity: k === i ? 1 : 0.5, duration: 0.3, ease: "power2.out" });
       gsap.to($(".keyframe-slider__marker", it), { scaleX: k === i ? 1 : 0, duration: 0.3, ease: "power2.out" });
     });
+    if (videos.length > 1) {
+      videos.forEach((v, k) => gsap.to(v, { opacity: k === Math.min(i, videos.length - 1) ? 1 : 0, duration: 0.6, ease: "power2.inOut", overwrite: true }));
+    }
     const s = slides[i];
     if (!s) return;
     if (subtitle) typeScramble(subtitle, s.subtitle);
@@ -78,8 +84,19 @@ export function initKeyframeSlider() {
     return () => { st.kill(); pinHeight.style.minHeight = ""; };
   });
 
-  // mobile accordion
+  // mobile accordion + its video stage: only the open step's video loads and plays, and only on screen
+  const stage = $(".gr-kf-stage", wrap);
+  const stageVideos = stage ? $$(".gr-kf-stage__video", stage) : [];
+  let step = 0, inView = false;
+  const syncStage = () => stageVideos.forEach((v, k) => {
+    v.classList.toggle("is--active", k === step);
+    v.muted = true;
+    if (k === step && inView && !reducedMotion()) v.play().catch(() => {}); else v.pause();
+  });
+  if (stage) new IntersectionObserver(([e]) => { inView = e.isIntersecting; syncStage(); }, { threshold: 0.15 }).observe(stage);
+
   $$(".keyframe-slider__accordion-trigger", wrap).forEach((btn, i, all) => btn.addEventListener("click", () => {
+    step = i; syncStage();
     all.forEach((b, k) => {
       const li = b.closest(".keyframe-slider__accordion-item");
       li.setAttribute("data-active", String(k === i));
