@@ -1,0 +1,8 @@
+{
+  "name": "globalreuse-proto-tools",
+  "private": true,
+  "dependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "three": "^0.188.0"
+  }
+}
