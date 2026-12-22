@@ -1,0 +1,40 @@
+{
+  "brand": "Global Reuse",
+  "tagline": "Gerenciamento de resíduos",
+  "deck_title": "identidade final",
+  "label": "Logo final",
+  "final": true,
+  "greyscale": false,
+  "brief": "Compra de ativos e gerenciamento de resíduos para empresas. A marca precisa parecer séria, industrial e confiável, falar de reaproveitamento sem cair no clichê da folha ou do globo, e conversar com o novo site: preto e branco, letras geométricas e um verde só.",
+  "adjectives": ["industrial", "confiável", "circular", "direto"],
+  "criteria": "Sucesso: reconhecível a 16 px, funciona em uma cor, mantém a ideia do O de reciclagem da marca atual e combina com o site.",
+  "nav": ["Serviços", "Como funciona", "Setores", "Contato"],
+  "brand_color": "#1F9D55",
+  "tile_color": "#0B0B0B",
+  "designer": "Proposta de identidade",
+  "mockups": ["signage", "box", "business-card", "website", "app-icon", "tshirt"],
+  "concepts": [
+    {
+      "name": "O em ciclo",
+      "symbol": "gr-symbol.svg",
+      "lockup": "gr-horizontal.svg",
+      "stacked": "gr-stacked.svg",
+      "symbol_on_tile": "gr-symbol.svg",
+      "symbol_on_dark": "gr-symbol.svg",
+      "lockup_on_dark": "gr-horizontal-dark.svg",
+      "stacked_on_dark": "gr-stacked-dark.svg",
+      "idea": "O O de GLOBAL é feito de três arcos que se perseguem: o ciclo de reaproveitamento dentro do próprio nome.",
+      "rationale": [
+        "Mantém o O de reciclagem da marca atual, em forma própria: arcos com pontas em chanfro, sem as setas genéricas",
+        "Um verde só, como no site; letras geométricas em caixa alta e subtítulo em fonte mono",
+        "O símbolo sozinho funciona como favicon, ícone de app, selo em caixa e adesivo no caminhão"
+      ]
+    }
+  ],
+  "recommendation": "Usar a versão horizontal como principal, o símbolo sozinho em espaços pequenos e a versão empilhada em placas e embalagens.",
+  "next_steps": [
+    "Licenciar a fonte Fractul (ou redesenhar as letras) antes do uso comercial",
+    "Busca de anterioridade de marca no INPI",
+    "Aplicar em papelaria, frota e etiquetas de lote"
+  ]
+}
