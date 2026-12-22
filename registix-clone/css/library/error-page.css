@@ -1,7 +1,0 @@
-/* Vue scope data-v-7fd47fec */
-.error-page[data-v-7fd47fec]{background-color:var(--background-color,#fff);color:var(--text-color,#000);display:grid;height:100dvh;min-height:600px;padding:calc(var(--unit-grid, 1rem)*1.5);place-items:center;position:relative;z-index:1}
-.error-page__inner[data-v-7fd47fec]{display:grid;gap:2rem;max-width:36rem;text-align:center;width:100%}
-.error-page__code[data-v-7fd47fec]{font-size:clamp(1rem,1.2vw,1.25rem);letter-spacing:.08em;margin:0;opacity:.75;text-transform:uppercase}
-.error-page__message[data-v-7fd47fec]{margin:0}
-.error-page__link[data-v-7fd47fec]{background:var(--red);border:none;border-radius:5px;color:#fff;cursor:pointer;font-size:16px;margin:30px auto 0;padding:10px 18px;transition:background-color .2s ease,color .2s ease;width:-moz-fit-content;width:fit-content}
-.error-page__link[data-v-7fd47fec]:hover{background-color:var(--black,#000);color:var(--white,#fff)}

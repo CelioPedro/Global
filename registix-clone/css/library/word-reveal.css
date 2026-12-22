@@ -1,7 +1,0 @@
-/* Vue scope data-v-19178836 */
-.word-reveal[data-v-19178836]{align-items:center;display:flex;justify-content:center;min-height:100svh;padding:calc(var(--unit-grid)*1)}
-.word-reveal__inner[data-v-19178836]{margin:0 auto;max-width:55%;text-align:center}
-.word-reveal__inner.word-reveal-animated[data-v-19178836]{font-kerning:none;overflow:hidden}
-.word-reveal__inner.word-reveal-animated[data-v-19178836] .word{display:inline-block;overflow:hidden;will-change:transform}
-.word-reveal__inner.word-reveal-animated[data-v-19178836] .word .char{display:inline-block}
-@media(max-width:1000px){.word-reveal__inner[data-v-19178836]{max-width:100%}}
