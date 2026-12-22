@@ -6,7 +6,7 @@
 //   the O finishes its turn on a 120° step (it has 3-fold symmetry), the logo lifts, the panel slides up
 //   and the page rises from 25dvh — the same reveal the Registix preloader used.
 // • Every page load (?intro=0 skips it); reduced motion → short fade. Fires "preloader-complete" like before.
-import { gsap } from "../core/env.js";
+import { gsap, ScrollTrigger, state } from "../core/env.js";
 import { lockScroll } from "../core/smooth-scroll.js";
 
 const MIN_MS = 1800;   // the full logo (letters done at ~1.4 s) holds for a moment
@@ -18,8 +18,12 @@ export function initPreloader() {
   const app = document.getElementById("app");
   const html = document.documentElement;
 
+  ScrollTrigger.clearScrollMemory?.("manual"); // or a refresh would hand the scroll back to the browser
+
   const finish = () => {
     lockScroll(false);
+    window.scrollTo(0, 0);
+    state.lenis?.scrollTo(0, { immediate: true, force: true });
     html.classList.remove("gr-intro-on");
     intro?.remove();
     gsap.set(app, { clearProps: "transform" });

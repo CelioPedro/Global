@@ -497,8 +497,11 @@ const html = await p.evaluate((C) => {
     `<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ABCMonumentGrotesk-Regular.woff2" crossorigin>`,
   ].join("");
   // intro: inline CSS + a tiny script that decides before the first paint whether it shows (every load; ?intro=0 skips it)
+  // every load starts at the top: a restored scroll position or a leftover #anchor would throw the page
+  // to another section when the intro ends (and to the wrong spot: the cycle only gets its height then)
   const introHead = `<style id="gr-intro-css">${C.perf.introCss}</style>` +
     `<script>document.documentElement.classList.add(/[?&]intro=0/.test(location.search)?"gr-intro-seen":"gr-intro-on");` +
+    `history.scrollRestoration="manual";location.hash&&history.replaceState(null,"",location.pathname+location.search);` +
     `setTimeout(function(){if(!document.body.classList.contains("preloader-complete")){var i=document.querySelector(".gr-intro");i&&i.remove();document.documentElement.classList.remove("gr-intro-on")}},9000)</script>` +
     `<noscript><style>.gr-intro{display:none}html.gr-intro-on{overflow:auto}</style></noscript>`;
   meta ? meta.insertAdjacentHTML("afterend", introHead + pre) : document.head.insertAdjacentHTML("afterbegin", introHead + pre);

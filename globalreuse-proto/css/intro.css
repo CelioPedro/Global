@@ -24,3 +24,4 @@
   .gi-loop, .gi-a, .gi-l, .gi-tag, .gr-intro__status { animation: none; opacity: 1; transform: none; }
 }
 html.gr-intro-on { overflow: hidden; }
+html.gr-intro-on #app { pointer-events: none; } /* a tap while the panel slides away must not open a hero link */
